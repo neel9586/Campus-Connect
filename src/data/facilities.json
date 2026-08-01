@@ -1,0 +1,77 @@
+[
+  {
+    "id": "library",
+    "name": "Zenith Automated Library",
+    "description": "A state-of-the-art academic sanctuary housing over 150,000 volumes and digital journals.",
+    "image": "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80",
+    "detailedOverview": "The Zenith Automated Library is the intellectual heart of the campus. Featuring a fully integrated RFID system, electronic book return booths, and self-check-out counters, it allows 24/7 access to digital archives and databases like IEEE, Elsevier, and Springer. Divided into collaborative study lounges and quiet research pods, it accommodates over 800 scholars.",
+    "features": [
+      "RFID Automated Book Checkout & Return",
+      "Full subscription to elite e-journals database",
+      "12 soundproofed Collaborative Brainstorming Rooms",
+      "Dedicated workstations with research toolboxes (SPSS, MATLAB)"
+    ],
+    "timings": "Daily: 08:00 AM - Midnight",
+    "contactPerson": "Dr. Alan Mercer (Chief Librarian)"
+  },
+  {
+    "id": "computer-lab",
+    "name": "Supercomputing Core Facility",
+    "description": "High-density computing grid configured with multi-core processors and GPU nodes.",
+    "image": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=800&q=80",
+    "detailedOverview": "Designed for complex computation, machine learning research, and data simulations, the Core Facility offers access to a rack-mounted private server cluster. High-speed 10Gbps fiber rings connect all workstations, enabling concurrent compilations and heavy rendering workloads for academic research projects.",
+    "features": [
+      "24 Xeon GPU Workstations with NVIDIA Tensor Cores",
+      "Centrally managed Linux/Windows dual-boot grids",
+      "Dedicated secure IoT sandbox sandbox and prototyping kits",
+      "Active cloud project sandbox credit accounts"
+    ],
+    "timings": "Weekdays: 08:00 AM - 10:00 PM",
+    "contactPerson": "Dr. Sarah Jenkins (Dept Chair)"
+  },
+  {
+    "id": "sports-complex",
+    "name": "Arena Sports Complex & Pool",
+    "description": "An Olympic-size swimming pool, indoor badminton courts, and tracking circles.",
+    "image": "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=80",
+    "detailedOverview": "Promoting holistic health, the Arena features a fully equipped fitness studio, wooden indoor basketball courts, a synthetic athletics track, and an Olympic-size swimming pool. Certified sports strategists offer training camps and represent the campus across national tournaments.",
+    "features": [
+      "8-lane Olympic-size Swimming Pool",
+      "Synthetic Running Track and Grass Football Turf",
+      "High-tech cardiovascular work-out fitness facilities",
+      "Indoor arenas for Table Tennis and Squash"
+    ],
+    "timings": "Daily: 06:00 AM - 09:00 PM",
+    "contactPerson": "Coach Roy Miller (Athletics Lead)"
+  },
+  {
+    "id": "hotel-hostels",
+    "name": "Elite Living Spaces (Hostels)",
+    "description": "Luxury premium student boarding suites with individual study tables and active dining halls.",
+    "image": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80",
+    "detailedOverview": "Our Premium residential blocks house students for immersive learning. Styled after modern micro-apartments, the suites showcase single and twin sharing setups with dynamic storage, private balconies, and dedicated high-speed Wi-Fi access. Resident lounges host recreation blocks and pantry facilities.",
+    "features": [
+      "Fully air-conditioned spaces with ergonomic workspaces",
+      "24/7 power backup and RO water pipelines",
+      "Chef-driven dining spaces with dynamic menu options",
+      "Recreation hubs featuring gaming setups and gym pods"
+    ],
+    "timings": "24/7 (Security Curfew at 10:30 PM)",
+    "contactPerson": "Warden Janice D'Souza"
+  },
+  {
+    "id": "auditorium",
+    "name": "Apex Convocation Hall",
+    "description": "A 1,200-seat state-of-the-art auditorium with 4K acoustics and projection systems.",
+    "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80",
+    "detailedOverview": "The Apex Convocation Hall is the primary venue for symposia, orientation events, guest lectures, and cultural productions. Equipped with acoustic panning panels and professional-grade projection grids, it delivers an immersive auditory experience.",
+    "features": [
+      "Dynamic Dolby Atmos sound mapping",
+      "Motorized stage panels and modern backlighting",
+      "Spacious green rooms and VIP reception chambers",
+      "Integrated live stream broadcast gear"
+    ],
+    "timings": "Open for scheduled university actions",
+    "contactPerson": "Prof. Linda Choi (Events Chief)"
+  }
+]

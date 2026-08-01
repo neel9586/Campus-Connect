@@ -1,0 +1,46 @@
+[
+  {
+    "id": "quantum-summit-2026",
+    "title": "Zenith Quantum Summit 2026",
+    "category": "Academic",
+    "date": "2026-10-15",
+    "time": "09:30 AM - 04:30 PM",
+    "location": "Grand Convocation Hall",
+    "shortDescription": "A premier convergence of global pioneers detailing the breakthroughs in quantum algorithms.",
+    "description": "The Zenith Quantum Summit brings together top research students, professors, and industry leaders from IBM, Google, and Oxford to present active breakthroughs in post-quantum cryptography, quantum cryptography, and computing dynamics. Includes keynote segments and interactive hands-on code labs.",
+    "banner": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "hackathon-campus-connect",
+    "title": "Campus Connect Hackfest",
+    "category": "Technical",
+    "date": "2026-09-08",
+    "time": "24 Hours (Begins 10:00 AM)",
+    "location": "Zenith AI Center",
+    "shortDescription": "24 hours of programming and project creation. Build systems solving campus-wide constraints.",
+    "description": "Hackfest challenges student groups to engineer software concepts that enrich local community or university lifespans. Sponsored by leading tech accelerators, winners walk away with project grants and incubation mentorship.",
+    "banner": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "cultural-aura-2026",
+    "title": "Campus Aura Art & Music Carnival",
+    "category": "Cultural",
+    "date": "2026-11-20",
+    "time": "03:00 PM - 10:00 PM",
+    "location": "Central Courtyard & Lawns",
+    "shortDescription": "Celebrating design, visual arts, soundscapes, and theatrical ensembles.",
+    "description": "Our highlight cultural extravaganza. Features design exhibitions, photography alleys, live fusion band concerts, classical theatrical musicals, and cuisines curated by culinary institutes.",
+    "banner": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "athletics-arena-championship",
+    "title": "Annual Inter-Department Athletics",
+    "category": "Sports",
+    "date": "2026-08-28",
+    "time": "07:00 AM - 06:00 PM",
+    "location": "Elite Sports Complex",
+    "shortDescription": "Teams compete across tracking, court tournaments, and swimming relays.",
+    "description": "The annual tournament testing fitness, stamina, and department collaboration. Showcases elite track events, swimming, table tennis, and lawn tennis, culminating in the Chancellor's Athletic Shield allocation.",
+    "banner": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=80"
+  }
+]

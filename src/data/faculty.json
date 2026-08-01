@@ -1,0 +1,362 @@
+[
+  {
+    "id": "sarah-jenkins",
+    "name": "Dr. Sarah Jenkins",
+    "designation": "Professor & HOD",
+    "qualification": "Ph.D. in Computer Science (Stanford University)",
+    "department": "computer-engineering",
+    "email": "s.jenkins@campusconnect.edu",
+    "researchInterest": "Advanced Neural Architectures & Spatial AI",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "marcus-vance",
+    "name": "Dr. Marcus Vance",
+    "designation": "Professor & HOD",
+    "qualification": "Ph.D. in Microelectronics (MIT)",
+    "department": "ece-engineering",
+    "email": "m.vance@campusconnect.edu",
+    "researchInterest": "Next-Gen RF Integrated Circuits & Sensors",
+    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "jignesh-vaghasia",
+    "name": "Prof. Dr. Jignesh G. Vaghasia",
+    "designation": "HOD & Professor",
+    "qualification": "Ph.D.",
+    "department": "mechanical-engineering",
+    "email": "head_mech@ssasit.ac.in",
+    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "bhumik-patel",
+    "name": "Prof. Bhumik J. Patel",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.E.",
+    "department": "mechanical-engineering",
+    "email": "bhumik.patel@ssasit.ac.in",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "anil-mangukiya",
+    "name": "Prof. Anil N. Mangukiya",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "mechanical-engineering",
+    "email": "anil.mangukiya@ssasit.ac.in",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "vipul-goti",
+    "name": "Prof. Vipul M. Goti",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. Pursuing",
+    "department": "mechanical-engineering",
+    "email": "vipul.goti@ssasit.ac.in",
+    "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "manish-bhatt",
+    "name": "Prof. Manish C. Bhatt",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. Pursuing",
+    "department": "mechanical-engineering",
+    "email": "manish.bhatt@ssasit.ac.in",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "mayur-modi",
+    "name": "Prof. Mayur S. Modi",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. Pursuing",
+    "department": "mechanical-engineering",
+    "email": "mayur.modi@ssasit.ac.in",
+    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "mayur-gohil",
+    "name": "Prof. Mayur B. Gohil",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "mechanical-engineering",
+    "email": "mayur.gohil@ssasit.ac.in",
+    "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "milan-senjaliya",
+    "name": "Prof. Milan A. Senjaliya",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "mechanical-engineering",
+    "email": "milan.senjaliya@ssasit.ac.in",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "haribhai-bareja",
+    "name": "Mr. Haribhai R. Bareja",
+    "designation": "Workshop Instructor",
+    "qualification": "Diploma",
+    "department": "mechanical-engineering",
+    "email": "haribhai.bareja@ssasit.ac.in",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "jayendra-patel",
+    "name": "Mr. Jayendra B. Patel",
+    "designation": "Welder, Workshop Instructor",
+    "qualification": "Welder",
+    "department": "mechanical-engineering",
+    "email": "jayendra.patel@ssasit.ac.in",
+    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "raghav-singhal",
+    "name": "Dr. Raghav Singhal",
+    "designation": "Dean & Professor of Finance",
+    "qualification": "Ph.D. in Venture Capital (London Business School)",
+    "department": "mba",
+    "email": "r.singhal@campusconnect.edu",
+    "researchInterest": "Corporate FinTech Disruption & Behavioral Finance",
+    "image": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "alistair-sterling",
+    "name": "Dr. Alistair Sterling",
+    "designation": "Professor & HOD",
+    "qualification": "Ph.D. in Structural Systems (Imperial College London)",
+    "department": "civil-engineering",
+    "email": "a.sterling@campusconnect.edu",
+    "researchInterest": "Earthquake Dynamics & Seismic-damp Designs",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "howard-stark",
+    "name": "Dr. Howard Stark",
+    "designation": "Professor & HOD",
+    "qualification": "Ph.D. in Power Electronics (MIT)",
+    "department": "electrical-engineering",
+    "email": "h.stark@campusconnect.edu",
+    "researchInterest": "High Voltage Relays & Smart-Micro Grids",
+    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "ken-thompson",
+    "name": "Dr. Ken Thompson",
+    "designation": "Professor & HOD",
+    "qualification": "Ph.D. in Cloud Networks (UC Berkeley)",
+    "department": "information-technology",
+    "email": "k.thompson@campusconnect.edu",
+    "researchInterest": "Virtualization Pipelines & Ingress Routing APIs",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "brijesh-mehta",
+    "name": "Dr. Brijeshkumar D. Mehta",
+    "designation": "Associate Professor & HOD",
+    "qualification": "Ph.D.",
+    "department": "imsc-it",
+    "email": "head_mscit@ssasit.ac.in",
+    "researchInterest": "Computer Networks & Advanced Data Security Systems",
+    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "ronak-vadiwala",
+    "name": "Dr. Ronak Mahendrakumar Vadiwala",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "department": "imsc-it",
+    "email": "ronak.vadiwala@campusconnect.edu",
+    "researchInterest": "Relational Databases & Scalable API Controllers",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "smruti-mehta",
+    "name": "Dr. Smruti Hemantkumar Mehta",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "department": "imsc-it",
+    "email": "smruti.mehta@campusconnect.edu",
+    "researchInterest": "Compiler Design Protocols & Logic Matrices",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "dharmishtha-surati",
+    "name": "Prof. Dharmishtha Harshadbhai Surati",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. Pursuing",
+    "department": "imsc-it",
+    "email": "dharmishtha.surati@campusconnect.edu",
+    "researchInterest": "Advanced Cryptographic Signatures & Graphs",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "bhavikkumar-chauhan",
+    "name": "Prof. Bhavikkumar Ajitkumar Chauhan",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. Pursuing",
+    "department": "imsc-it",
+    "email": "bhavik.chauhan@campusconnect.edu",
+    "researchInterest": "Decentralized Virtualization & Cloud Security",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "divya-padhiyar",
+    "name": "Prof. Divya Rameshbhai Padhiyar",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech",
+    "department": "imsc-it",
+    "email": "divya.padhiyar@campusconnect.edu",
+    "researchInterest": "Object-Oriented Programming & Web Engineering",
+    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "radha-bhanderi",
+    "name": "Prof. Radha Bhanderi",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech",
+    "department": "imsc-it",
+    "email": "radha.bhanderi@campusconnect.edu",
+    "researchInterest": "Microprocessor Integrations & Embedded Systems",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "priyanka-patil",
+    "name": "Prof. Priyanka Chetan Patil",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. Pursuing",
+    "department": "bca",
+    "email": "priyanka.patil@campusconnect.edu",
+    "researchInterest": "Mobile Application Architectures & UI Optimization",
+    "image": "https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "priyankakumari-rathod",
+    "name": "Prof. Priyankakumari Dharamsinh Rathod",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "Ph.D. Pursuing",
+    "department": "imsc-it",
+    "email": "priyanka.rathod@campusconnect.edu",
+    "researchInterest": "Information Engineering & Strategic Tech Valuations",
+    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "harshil-naik",
+    "name": "Prof. Harshil Ajaybhai Naik",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "Ph.D. Pursuing",
+    "department": "imsc-it",
+    "email": "harshil.naik@campusconnect.edu",
+    "researchInterest": "Advanced Algorithmic Performance & Complexity Models",
+    "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "divyaben-nasariwala",
+    "name": "Prof. Divyaben A. Nasariwala",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.Sc. IT",
+    "department": "imsc-it",
+    "email": "divyaben.nasariwala@campusconnect.edu",
+    "researchInterest": "Data Visualizations & Human Computer Interfaces",
+    "image": "https://images.unsplash.com/photo-1594744803329-e58b31de215f?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "sanjay-patil",
+    "name": "Prof. Sanjay Patil",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.Sc. IT",
+    "department": "imsc-it",
+    "email": "sanjay.patil@campusconnect.edu",
+    "researchInterest": "Software Systems Engineering & Quality Auditing",
+    "image": "https://images.unsplash.com/photo-1500048993953-d23a436266cf?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "dhaval-kargar",
+    "name": "Mr. Dhaval Kargar",
+    "designation": "Lab Assistant",
+    "qualification": "B.C.A",
+    "department": "imsc-it",
+    "email": "dhaval.kargar@campusconnect.edu",
+    "researchInterest": "Network Configurations & Hardware Maintenance Hubs",
+    "image": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "suraj-gupta",
+    "name": "Mr. Suraj Prasad Gupta",
+    "designation": "Lab Assistant",
+    "qualification": "B.C.A",
+    "department": "imsc-it",
+    "email": "suraj.gupta@campusconnect.edu",
+    "researchInterest": "System Orchestrator Tools & Virtual Lab Configurations",
+    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "philip-kotler",
+    "name": "Dr. Philip Kotler",
+    "designation": "Professor of Marketing & HOD",
+    "qualification": "Ph.D. in Marketing (MIT)",
+    "department": "bba",
+    "email": "p.kotler@campusconnect.edu",
+    "researchInterest": "Retail Layout Metrics & Consumer Analytics",
+    "image": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "donald-knuth",
+    "name": "Prof. Donald Knuth",
+    "designation": "Associate Professor & HOD",
+    "qualification": "M.S. in Software Systems (Stanford)",
+    "department": "bca",
+    "email": "d.knuth@campusconnect.edu",
+    "researchInterest": "Discrete Logic Maps & Sorting Algorithms",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "linus-torvalds",
+    "name": "Dr. Linus Torvalds",
+    "designation": "Professor & HOD",
+    "qualification": "Ph.D. in Operating Systems (Helsinki)",
+    "department": "mca",
+    "email": "l.torvalds@campusconnect.edu",
+    "researchInterest": "Operating Kernels & Sandbox Compute Containers",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "noam-chomsky",
+    "name": "Dr. Noam Chomsky",
+    "designation": "Professor of Linguistics & HOD",
+    "qualification": "Ph.D. in Cognitive Linguistics (Harvard)",
+    "department": "humanities",
+    "email": "n.chomsky@campusconnect.edu",
+    "researchInterest": "Generative Sentence Logic & Structural Grammars",
+    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "alan-mercer",
+    "name": "Dr. Alan Mercer",
+    "designation": "Associate Professor",
+    "qualification": "Ph.D. in Quantum Computing (Oxford University)",
+    "department": "computer-engineering",
+    "email": "a.mercer@campusconnect.edu",
+    "researchInterest": "Quantum Crypto and Post-Quantum Protocols",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "linda-choi",
+    "name": "Prof. Linda Choi",
+    "designation": "Assistant Professor",
+    "qualification": "M.S. in Software Systems (CMU)",
+    "department": "computer-engineering",
+    "email": "l.choi@campusconnect.edu",
+    "researchInterest": "Distributed Web Interfaces & HCI Design Systems",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": "david-evans",
+    "name": "Dr. David Evans",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. in Signal Processing (ETH Zurich)",
+    "department": "ece-engineering",
+    "email": "d.evans@campusconnect.edu",
+    "researchInterest": "Satellite Signal Extraction & Array Networks",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
+  }
+]

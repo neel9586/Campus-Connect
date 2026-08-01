@@ -1,0 +1,489 @@
+[
+  {
+    "id": "mechanical-engineering",
+    "name": "Mechanical Engineering",
+    "shortDescription": "Advancing thermodynamics, dynamics, and automated fabrication systems.",
+    "image": "https://images.unsplash.com/photo-1537462715879-360eeb61a0bc?auto=format&fit=crop&w=800&q=80",
+    "overview": "Merging physics with material sciences, the department empowers students in structural design, robotics dynamics, finite element modeling, and low-gravity fluid simulations, keeping them at the frontier of smart electric vehicle design and space missions.",
+    "hod": {
+      "name": "Prof. Dr. Jignesh G. Vaghasia",
+      "designation": "HOD & Professor",
+      "qualification": "Ph.D.",
+      "bio": "Prof. Dr. Jignesh G. Vaghasia is the Head of Department for Mechanical Engineering, leading research in thermal systems and manufacturing design.",
+      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80",
+      "email": "head_mech@ssasit.ac.in"
+    },
+    "laboratories": [
+      {
+        "name": "Robotics & Haptic Interaction Lab",
+        "description": "Equipped with industrial robotic arms and spatial feedback mechanisms for testing intelligent assembly protocols.",
+        "image": "https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=400&q=80"
+      },
+      {
+        "name": "Fluid Mechanics Testing Lab",
+        "description": "Features high-velocity flow systems and measurement arrays for viscous fluids and aerodynamics studies.",
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Undergraduate",
+        "name": "B.Tech in Mechanical Engineering",
+        "duration": "4 Years",
+        "seats": 60
+      },
+      {
+        "level": "Postgraduate",
+        "name": "M.Tech in Autonomous Systems & Robotics",
+        "duration": "2 Years",
+        "seats": 18
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
+    "id": "civil-engineering",
+    "name": "Civil Engineering",
+    "shortDescription": "Designing smart cities, structural integrity, and eco-friendly structures.",
+    "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80",
+    "overview": "Civil Engineering focuses on shaping resilient infrastructure: from high-rise buildings and transit lines to sustainable drainage channels. We integrate advanced structural materials with seismic monitoring rigs to withstand tectonic vulnerabilities.",
+    "hod": {
+      "name": "Dr. Alistair Sterling",
+      "designation": "Professor & Head of Department",
+      "qualification": "Ph.D. in Structural Systems (Imperial College London)",
+      "bio": "Dr. Sterling has designed seismic-damping skyscrapers in Tokyo and currently advises public policy groups on infrastructure longevity.",
+      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
+    },
+    "laboratories": [
+      {
+        "name": "Geotechnical & Soil Testing Lab",
+        "description": "Equipped with triaxial shear machines to test soils under compression load stresses.",
+        "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=400&q=80"
+      },
+      {
+        "name": "Advanced Structures Room",
+        "description": "Features concrete mixers, structural models, and loading frames for stress-strain analysis.",
+        "image": "https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Undergraduate",
+        "name": "B.Tech in Civil Engineering",
+        "duration": "4 Years",
+        "seats": 60
+      },
+      {
+        "level": "Postgraduate",
+        "name": "M.Tech in Structural Engineering & Dynamics",
+        "duration": "2 Years",
+        "seats": 18
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
+    "id": "computer-engineering",
+    "name": "Computer Engineering",
+    "shortDescription": "Advancing computing intelligence, cloud systems, and compiler designs.",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80",
+    "overview": "The Department of Computer Engineering provides a premier research-oriented environment focusing on AI, Cloud Architecture, Cyber-Physical Systems, and Quantum Computing. Through advanced curriculum and corporate tie-ups with leading Silicon Valley tech conglomerates, we foster innovation and elite engineering discipline.",
+    "hod": {
+      "name": "Dr. Sarah Jenkins",
+      "designation": "Professor & Head of Department",
+      "qualification": "Ph.D. in Computer Science (Stanford University)",
+      "bio": "Dr. Jenkins has over 18 years of academic and industrial research hosting elite patents in Advanced Deep Learning and Robotics. Former Principal Architect at Google Brain.",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+    },
+    "laboratories": [
+      {
+        "name": "Zenith AI & Deep Learning Center",
+        "description": "Equipped with state-of-the-art supercomputing nodes and NVIDIA A100 Tensor Core GPUs for training large language models.",
+        "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=400&q=80"
+      },
+      {
+        "name": "Quantum Informatics & Security Lab",
+        "description": "Explores post-quantum cryptography protocols, decentralized distributed ledgers, and zero-knowledge proofs.",
+        "image": "https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Undergraduate",
+        "name": "B.Tech in Computer Engineering",
+        "duration": "4 Years",
+        "seats": 120
+      },
+      {
+        "level": "Postgraduate",
+        "name": "M.Tech in Intelligent Systems",
+        "duration": "2 Years",
+        "seats": 30
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
+    "id": "electrical-engineering",
+    "name": "Electrical Engineering",
+    "shortDescription": "Designing smart micro-grids, renewable systems, and power relays.",
+    "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=80",
+    "overview": "The Department of Electrical Engineering equips students to design intelligent energy solutions. Our courses cover electrical circuitry grids, solar converters, hybrid motors, and solid-state power systems.",
+    "hod": {
+      "name": "Dr. Howard Stark",
+      "designation": "Professor & Head of Department",
+      "qualification": "Ph.D. in Power Systems (MIT)",
+      "bio": "Dr. Stark is a recipient of national energy innovation awards, specializing in integration of wind-solar grids and high-voltage transmission relays.",
+      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+    },
+    "laboratories": [
+      {
+        "name": "Smart Grid & Microgrid Hub",
+        "description": "Includes real-time signal processing systems to model citywide energy distribution flows.",
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=80"
+      },
+      {
+        "name": "Electrical Machines & Transformers Lab",
+        "description": "Industrial alternators and induction motors rigged for slip-test analysis and efficiency indexing.",
+        "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Undergraduate",
+        "name": "B.Tech in Electrical Engineering",
+        "duration": "4 Years",
+        "seats": 60
+      },
+      {
+        "level": "Postgraduate",
+        "name": "M.Tech in Renewable Energy Systems",
+        "duration": "2 Years",
+        "seats": 18
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1569003339405-ea396a5a8a90?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
+    "id": "ece-engineering",
+    "name": "E&C Engineering",
+    "shortDescription": "Designing microprocessors, VLSI wafers, and wireless signal networks.",
+    "image": "https://images.unsplash.com/photo-1517055727180-d5a174381735?auto=format&fit=crop&w=800&q=80",
+    "overview": "The Department of Electronics & Communication Engineering equips students to design high-speed communication systems, microcontrollers, and micro-electromechanical systems (MEMS). We build systems that power local telecommunications networks and deep-space communication channels.",
+    "hod": {
+      "name": "Dr. Marcus Vance",
+      "designation": "Professor & Head of Department",
+      "qualification": "Ph.D. in Microelectronics (MIT)",
+      "bio": "Dr. Vance is a recipient of the IEEE Semiconductor Innovation Award, with 25+ years expertise in RF Integrated Circuits and VLSI system designs for medical bio-sensors.",
+      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+    },
+    "laboratories": [
+      {
+        "name": "VLSI Engineering Lab",
+        "description": "Equipped with Cadence and Synopsys design suites for semiconductor layout fabrication simulation.",
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&q=80"
+      },
+      {
+        "name": "Wireless Communication & RF Systems Lab",
+        "description": "Features Vector Network Analyzers and digital spectrum testers for testing millimeter-wave communication protocols.",
+        "image": "https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Undergraduate",
+        "name": "B.Tech in Electronics & Communication Eng.",
+        "duration": "4 Years",
+        "seats": 90
+      },
+      {
+        "level": "Postgraduate",
+        "name": "M.Tech in VLSI & Embedded Systems",
+        "duration": "2 Years",
+        "seats": 24
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
+    "id": "information-technology",
+    "name": "Information Technology",
+    "shortDescription": "Securing web services, distributed databases, and cloud relays.",
+    "image": "https://images.unsplash.com/photo-1515378866547-44a9e5cb89f0?auto=format&fit=crop&w=800&q=80",
+    "overview": "The IT Department structures hyper-scale databases, protects application surfaces from threat vectors, and automates server deployment pipelines using Kubernetes cluster architectures.",
+    "hod": {
+      "name": "Dr. Ken Thompson",
+      "designation": "Professor & Head of Department",
+      "qualification": "Ph.D. in Cloud Networks (UC Berkeley)",
+      "bio": "Dr. Ken specializes in distributed system scheduling, OS kernelling, and hybrid cloud scaling topologies.",
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+    },
+    "laboratories": [
+      {
+        "name": "Cloud Systems & DevOps Suite",
+        "description": "Private clouds setups running Docker containers and ingress routing testing systems.",
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=400&q=80"
+      },
+      {
+        "name": "Threat intelligence & Decryption Arena",
+        "description": "Sandboxed networks configured with malware analysers and penetration checking nodes.",
+        "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Undergraduate",
+        "name": "B.Tech in Information Technology",
+        "duration": "4 Years",
+        "seats": 90
+      },
+      {
+        "level": "Postgraduate",
+        "name": "M.Tech in Cloud Computing & Cryptography",
+        "duration": "2 Years",
+        "seats": 24
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
+    "id": "imsc-it",
+    "name": "Integrated MSc IT",
+    "shortDescription": "Full-stack informatics, logic matrices, and computational algebra.",
+    "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+    "overview": "A comprehensive 5-year curriculum integrating software development, logical system architectures, cryptography algorithms, and math matrices for high performance data structures scaling.",
+    "hod": {
+      "name": "Dr. Brijeshkumar D. Mehta",
+      "designation": "Associate Professor & HOD",
+      "qualification": "Ph.D.",
+      "bio": "Dr. Brijeshkumar D. Mehta is the Head of Department for Integrated MSc IT, specializing in computer networks and information security architectures.",
+      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80",
+      "email": "head_mscit@ssasit.ac.in"
+    },
+    "laboratories": [
+      {
+        "name": "Software Compilation Design Lab",
+        "description": "Features virtual machines set up for researching lexers, parsers, and custom script runtimes.",
+        "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=400&q=80"
+      },
+      {
+        "name": "Algebraic Networks Simulation Lab",
+        "description": "Focused on algebraic calculations, algorithmic graph mappings, and networking vectors.",
+        "image": "https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Integrated",
+        "name": "Integrated M.Sc in Information Technology",
+        "duration": "5 Years",
+        "seats": 60
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
+    "id": "bba",
+    "name": "BBA",
+    "shortDescription": "Cultivating leaders in marketing, operations, and analytical strategy.",
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
+    "overview": "The BBA program trains students in business fundamentals, marketing mechanics, corporate finance management, and fintech tools, prepping them for consulting and start-up environments.",
+    "hod": {
+      "name": "Dr. Philip Kotler",
+      "designation": "Professor of Marketing",
+      "qualification": "Ph.D. in Marketing (MIT)",
+      "bio": "Dr. Kotler is a former strategist for Fortune 500 commerce groups, researching buyer behavior and interactive advertisements.",
+      "image": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=400&q=80"
+    },
+    "laboratories": [
+      {
+        "name": "Marketing Analytics Sandbox",
+        "description": "Uses click-stream software and behavior tracker models to chart retail layout optimizations.",
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Undergraduate",
+        "name": "BBA in Business Analytics & Fintech",
+        "duration": "3 Years",
+        "seats": 60
+      },
+      {
+        "level": "Undergraduate",
+        "name": "BBA in Digital Marketing Operations",
+        "duration": "3 Years",
+        "seats": 60
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
+    "id": "mba",
+    "name": "MBA",
+    "shortDescription": "Bridging international investment rules with strategic venture financing.",
+    "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80",
+    "overview": "The MBA programs empower students to manage multinational investment profiles, run simulations in asset valuation, and devise corporate restructuring strategy plans.",
+    "hod": {
+      "name": "Dr. Raghav Singhal",
+      "designation": "Dean & Professor of Finance",
+      "qualification": "Ph.D. in Venture Capital (London Business School)",
+      "bio": "Dr. Singhal is a former investment partner at Goldman Sachs London and has published extensively on fintech disruptions and behavioral finance economics.",
+      "image": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=400&q=80"
+    },
+    "laboratories": [
+      {
+        "name": "Strategic Financial Simulation Room",
+        "description": "Live Bloomberg terminals and market feeds for real-time portfolio management and financial asset valuation.",
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Postgraduate",
+        "name": "M.B.A in Global Corporate Finance",
+        "duration": "2 Years",
+        "seats": 60
+      },
+      {
+        "level": "Executive",
+        "name": "Executive Management Certificate Program",
+        "duration": "1 Year",
+        "seats": 40
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1431540015161-0bf868a2d407?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
+    "id": "bca",
+    "name": "BCA",
+    "shortDescription": "Designing interface logic, scripting codes, and database setups.",
+    "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=800&q=80",
+    "overview": "Built for software aspirants, BCA covers web developments, android programming, database structure layouts, and software architectures to fit fast-growing tech demands.",
+    "hod": {
+      "name": "Prof. Donald Knuth",
+      "designation": "Associate Professor & HOD",
+      "qualification": "M.S. in Software Systems (Stanford)",
+      "bio": "Dr. Donald researches discrete logic, algorithm complexity charts, and high-performance programming practices.",
+      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+    },
+    "laboratories": [
+      {
+        "name": "App Architecture & Web Suite",
+        "description": "Configured with modern editors and compiler toolchains for developing full-stack applications.",
+        "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Undergraduate",
+        "name": "Bachelor of Computer Applications (BCA)",
+        "duration": "3 Years",
+        "seats": 90
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1515378866547-44a9e5cb89f0?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
+    "id": "mca",
+    "name": "MCA",
+    "shortDescription": "Researching operating kernels, API routing, and server orchestration.",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+    "overview": "The MCA program covers structural database architectures, virtualization systems, Unix kernel scheduling, and modern web application layers, bridging theoretical computation with industry tooling.",
+    "hod": {
+      "name": "Dr. Linus Torvalds",
+      "designation": "Professor & Head of Department",
+      "qualification": "Ph.D. in Operating Systems (Helsinki)",
+      "bio": "Dr. Linus Torvalds is an active open-source researcher, specializing in kernel development, system architectures, and virtualization.",
+      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+    },
+    "laboratories": [
+      {
+        "name": "Unix Kernel & Compute Lab",
+        "description": "Equipped with specialized operating systems for studying low-level calls and custom server scripts.",
+        "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Postgraduate",
+        "name": "Master of Computer Applications (MCA)",
+        "duration": "2 Years",
+        "seats": 60
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
+    "id": "humanities",
+    "name": "Humanities & Social Science",
+    "shortDescription": "Deciphering literary grammar rules, cognitive logic, and ethics.",
+    "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80",
+    "overview": "The Humanities Department explores literature, sociology, cognitive grammar models, and social economics. We training students in critical writing, ethics, and developmental analytics.",
+    "hod": {
+      "name": "Dr. Noam Chomsky",
+      "designation": "Professor of Linguistics",
+      "qualification": "Ph.D. in Cognitive Linguistics (Harvard)",
+      "bio": "Dr. Chomsky is a leading theory author in mental structures, cognitive grammars, and generative sentence logic diagrams.",
+      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+    },
+    "laboratories": [
+      {
+        "name": "Cognitive Psychology Simulation Lab",
+        "description": "Equipped with tracking equipment for studying visual comprehension and focus matrices.",
+        "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Undergraduate",
+        "name": "B.A. in English Literature & Critical Writing",
+        "duration": "3 Years",
+        "seats": 40
+      },
+      {
+        "level": "Postgraduate",
+        "name": "M.A. in Social Dynamics & Economics",
+        "duration": "2 Years",
+        "seats": 20
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80"
+    ]
+  }
+]
