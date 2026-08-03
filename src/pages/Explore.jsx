@@ -51,7 +51,7 @@ const Explore = () => {
       {/* Page Header */}
       <div className="flex flex-col gap-4 border-b border-slate-200 dark:border-slate-850 pb-8">
         <div className="inline-flex items-center gap-2 text-royal-blue dark:text-accent-gold font-semibold uppercase tracking-widest text-xs">
-          <FiCompass className="text-sm" /> Explore Campus Connect
+          <FiCompass className="text-sm" /> Explore SSASIT
         </div>
         <h1 className="font-serif text-3xl md:text-5xl font-bold text-navy-dark dark:text-white my-0">
           Our Vision, Mission &amp; Heritage

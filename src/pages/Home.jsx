@@ -1,66 +1,48 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FiArrowRight, FiBookOpen, FiActivity, FiUsers, FiAward } from 'react-icons/fi';
-import { RiDoubleQuotesR } from 'react-icons/ri';
+import { FiArrowRight } from 'react-icons/fi';
+
 import departmentsData from '../data/departments.json';
 import eventsData from '../data/events.json';
-import facilitiesData from '../data/facilities.json';
 
 const Home = () => {
-  // Testimonials state
-  const [activeTestimonial, setActiveTestimonial] = useState(0);
-  
+
   // Events gallery carousel state
   const [currentEventIdx, setCurrentEventIdx] = useState(0);
-
-  const prevEvent = () => {
-    setCurrentEventIdx((prev) => (prev === 0 ? eventsData.length - 1 : prev - 1));
-  };
+  const [isEventsHovered, setIsEventsHovered] = useState(false);
 
   const nextEvent = () => {
     setCurrentEventIdx((prev) => (prev === eventsData.length - 1 ? 0 : prev + 1));
   };
 
+  useEffect(() => {
+    if (isEventsHovered) return;
+    const interval = setInterval(() => {
+      nextEvent();
+    }, 4000);
+    return () => clearInterval(interval);
+  }, [isEventsHovered]);
+
   // Departments vertical scrolling row states
   const [activeRowIdx, setActiveRowIdx] = useState(0);
   const totalRows = 3;
-
-  const prevRow = () => {
-    setActiveRowIdx((prev) => (prev === 0 ? totalRows - 1 : prev - 1));
-  };
+  const [isHovered, setIsHovered] = useState(false);
 
   const nextRow = () => {
     setActiveRowIdx((prev) => (prev === totalRows - 1 ? 0 : prev + 1));
   };
 
-  const testimonials = [
-    {
-      name: "Christina Sterling",
-      role: "Class of 2025, CSE",
-      quote: "The Zenith AI Lab provided me the resources to build real-world models. The faculty acted as mentors, shaping my engineering worldview.",
-      avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80"
-    },
-    {
-      name: "Arthur Pendelton",
-      role: "Graduate, MBA",
-      quote: "Campus Connect's business ecosystem matches global standards. The Bloomberg terminal room gave me real financial modeling experience.",
-      avatar: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=150&q=80"
-    },
-    {
-      name: "Divya Nair",
-      role: "Class of 2026, ECE",
-      quote: "Working in the VLSI labs with top instruments has clarified hardware layouts beyond standard textbook diagrams.",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80"
-    }
-  ];
+  useEffect(() => {
+    if (isHovered) return;
+    const interval = setInterval(() => {
+      nextRow();
+    }, 3000);
+    return () => clearInterval(interval);
+  }, [isHovered]);
 
-  const stats = [
-    { label: "Elite Students", count: "8,500+", icon: <FiUsers /> },
-    { label: "Expert Faculty", count: "450+", icon: <FiAward /> },
-    { label: "Tech Departments", count: "12+", icon: <FiBookOpen /> },
-    { label: "Active Courses", count: "45+", icon: <FiActivity /> }
-  ];
+
+
 
   // Animation variants
   const containerVariants = {
@@ -86,7 +68,7 @@ const Home = () => {
         <div className="absolute inset-0 z-0">
           <img
             src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1920&q=85"
-            alt="Campus Connect Hero"
+            alt="SSASIT Hero"
             className="w-full h-full object-cover opacity-35 dark:opacity-25 filter grayscale-[20%]"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-navy-dark via-navy-dark/40 to-transparent" />
@@ -121,7 +103,7 @@ const Home = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="max-w-2xl text-slate-300 text-base md:text-xl font-normal leading-relaxed tracking-wide"
           >
-            Welcome to Campus Connect. Explore active faculty archives, modern lab facilities, and chronological event tables compiled by student scholars.
+            Welcome to SSASIT. Explore active faculty archives, modern lab facilities, and chronological event tables compiled by student scholars.
           </motion.p>
 
           <motion.div
@@ -140,34 +122,6 @@ const Home = () => {
         </div>
       </section>
 
-      {/* 2. Dynamic Counters / Statistics */}
-      <section className="relative z-10 -mt-16 max-w-7xl mx-auto px-6 md:px-12">
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          className="grid grid-cols-2 lg:grid-cols-4 gap-6 p-8 md:p-12 rounded-3xl glass-light dark:glass-dark shadow-2xl"
-        >
-          {stats.map((stat, idx) => (
-            <motion.div
-              key={idx}
-              variants={cardVariants}
-              className="flex flex-col items-center justify-center text-center gap-2 p-4 border-r border-slate-205 dark:border-slate-800/60 last:border-0"
-            >
-              <div className="w-12 h-12 rounded-2xl bg-royal-blue/10 dark:bg-accent-gold/10 text-royal-blue dark:text-accent-gold flex items-center justify-center text-xl mb-1 shadow-inner">
-                {stat.icon}
-              </div>
-              <span className="font-sans text-3xl md:text-4xl font-extrabold text-navy-dark dark:text-white tracking-tight">
-                {stat.count}
-              </span>
-              <span className="text-xs uppercase tracking-widest text-slate-500 dark:text-slate-400 font-semibold">
-                {stat.label}
-              </span>
-            </motion.div>
-          ))}
-        </motion.div>
-      </section>
 
       {/* 3. Academic Departments */}
       <section className="py-24 px-6 md:px-12 max-w-7xl mx-auto text-left">
@@ -182,19 +136,12 @@ const Home = () => {
           </div>
         </div>
 
-        <div className="relative w-full group/slider">
+        <div
+          className="relative w-full group/slider"
+          onMouseEnter={() => setIsHovered(true)}
+          onMouseLeave={() => setIsHovered(false)}
+        >
           <div className="relative w-full">
-            {/* Previous Button (Left) */}
-            <button
-              onClick={prevRow}
-              className="absolute -left-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-navy-dark dark:text-white transition-all cursor-pointer border border-slate-205 dark:border-slate-800 flex items-center justify-center shadow-lg lg:opacity-0 lg:group-hover/slider:opacity-100 duration-350"
-              aria-label="Previous page"
-            >
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
-              </svg>
-            </button>
-
             <div className="overflow-hidden min-h-[170px] w-full py-2">
               <AnimatePresence mode="wait">
                 <motion.div
@@ -231,17 +178,6 @@ const Home = () => {
                 </motion.div>
               </AnimatePresence>
             </div>
-
-            {/* Next Button (Right) */}
-            <button
-              onClick={nextRow}
-              className="absolute -right-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-navy-dark dark:text-white transition-all cursor-pointer border border-slate-205 dark:border-slate-800 flex items-center justify-center shadow-lg lg:opacity-0 lg:group-hover/slider:opacity-100 duration-350"
-              aria-label="Next page"
-            >
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-              </svg>
-            </button>
           </div>
 
           {/* Pagination Dots (Horizontal) */}
@@ -261,20 +197,24 @@ const Home = () => {
       </section>
 
       {/* 4. Events Gallery Carousel */}
-      <section className="w-full py-20 px-6 md:px-12 bg-slate-950 text-white text-left relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-950/20 via-slate-950 to-slate-950 z-0" />
+      <section className="w-full py-20 px-6 md:px-12 bg-white dark:bg-slate-950 text-navy-dark dark:text-white transition-colors duration-300 text-left relative overflow-hidden border-y border-slate-205 dark:border-slate-850">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-50/10 via-white to-white dark:from-blue-950/20 dark:via-slate-950 dark:to-slate-950 z-0 transition-colors duration-300" />
         
         <div className="relative z-10 max-w-5xl mx-auto flex flex-col gap-8">
           <div className="flex flex-col gap-2">
             <span className="text-royal-blue dark:text-accent-gold font-semibold uppercase tracking-widest text-xs">
               Campus Highlights
             </span>
-            <h2 className="font-serif text-3xl md:text-5xl font-bold text-white leading-tight">
+            <h2 className="font-serif text-3xl md:text-5xl font-bold text-navy-dark dark:text-white leading-tight">
               Events Gallery
             </h2>
           </div>
 
-          <div className="relative w-full h-[320px] md:h-[450px] rounded-3xl overflow-hidden border border-slate-800/80 group">
+          <div
+            className="relative w-full h-[320px] md:h-[450px] rounded-3xl overflow-hidden border border-slate-205 dark:border-slate-800/80 group"
+            onMouseEnter={() => setIsEventsHovered(true)}
+            onMouseLeave={() => setIsEventsHovered(false)}
+          >
             {/* Slide Image */}
             <img
               src={eventsData[currentEventIdx].banner}
@@ -300,26 +240,6 @@ const Home = () => {
               </span>
             </div>
 
-            {/* Navigation buttons */}
-            <button
-              onClick={prevEvent}
-              className="absolute left-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/40 hover:bg-black/60 border border-slate-700/50 hover:border-slate-500 text-white flex items-center justify-center transition-all duration-200 cursor-pointer shadow-lg backdrop-blur-sm"
-              aria-label="Previous event"
-            >
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
-              </svg>
-            </button>
-            <button
-              onClick={nextEvent}
-              className="absolute right-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-black/40 hover:bg-black/60 border border-slate-700/50 hover:border-slate-500 text-white flex items-center justify-center transition-all duration-205 cursor-pointer shadow-lg backdrop-blur-sm"
-              aria-label="Next event"
-            >
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-              </svg>
-            </button>
-
             {/* Indicator dots top right */}
             <div className="absolute top-6 right-8 flex gap-2">
               {eventsData.map((_, idx) => (
@@ -337,7 +257,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* 5. Campus Highlights / Facilities */}
+      {/* 5. Campus Highlights */}
       <section className="py-24 px-6 md:px-12 max-w-7xl mx-auto text-left">
         <div className="flex flex-col md:flex-row justify-between items-baseline gap-4 mb-16">
           <div>
@@ -348,159 +268,106 @@ const Home = () => {
               Campus Highlights
             </h2>
           </div>
-          <Link
-            to="/campus"
-            className="flex items-center gap-2 text-sm font-semibold text-royal-blue dark:text-accent-gold hover:underline transition-all duration-300"
-          >
-            Explore Campus Map <FiArrowRight />
-          </Link>
         </div>
 
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch"
-        >
-          {/* Playable Video Player */}
+        <div className="max-w-4xl mx-auto">
           <motion.div
             variants={cardVariants}
-            className="lg:col-span-7 flex flex-col justify-between p-6 rounded-3xl bg-white dark:bg-navy-cardDark border border-slate-200 dark:border-slate-850 shadow-md flex-grow"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="flex flex-col justify-between p-6 rounded-3xl bg-white dark:bg-navy-cardDark border border-slate-205 dark:border-slate-850 shadow-md aspect-video w-full bg-black"
           >
-            <div className="flex flex-col gap-2 mb-4">
-              <h3 className="font-serif text-xl font-bold text-navy-dark dark:text-white my-0">
-                Playable Campus Tour
-              </h3>
-              <p className="text-xs text-slate-550 dark:text-slate-400 font-light">
-                Take a virtual walkthrough of our infrastructure, facilities, and dynamic student hub.
-              </p>
-            </div>
-            
-            <div className="relative rounded-2xl overflow-hidden aspect-video border border-slate-105 dark:border-slate-800 bg-black shadow-inner flex-grow">
-              <iframe
-                className="w-full h-full"
-                src="https://www.youtube.com/embed/_-DtSqFdUXs"
-                title="SSASIT Campus Tour Video"
-                frameBorder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-              ></iframe>
-            </div>
+            <iframe
+              className="w-full h-full rounded-2xl"
+              src="https://www.youtube.com/embed/_-DtSqFdUXs"
+              title="SSASIT Campus Tour Video"
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowFullScreen
+            ></iframe>
           </motion.div>
-
-          {/* Vertical stacked highlights list */}
-          <div className="lg:col-span-5 flex flex-col gap-6">
-            {facilitiesData.slice(0, 2).map((facility) => (
-              <motion.div
-                key={facility.id}
-                variants={cardVariants}
-                className="flex flex-col sm:flex-row rounded-2xl bg-white dark:bg-navy-cardDark border border-slate-200 dark:border-slate-850 hover-scale shadow-md hover:shadow-xl transition-all duration-300 group overflow-hidden h-full"
-              >
-                {/* Facility Image */}
-                <div className="relative w-full sm:w-2/5 h-48 sm:h-auto overflow-hidden shrink-0">
-                  <img
-                    src={facility.image}
-                    alt={facility.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
-                </div>
-
-                {/* Content info */}
-                <div className="p-6 flex flex-col justify-between flex-grow gap-3 text-left">
-                  <div className="flex flex-col gap-2">
-                    <h2 className="font-serif text-lg font-bold text-navy-dark dark:text-white group-hover:text-royal-blue dark:group-hover:text-accent-gold transition-colors duration-300 my-0 leading-snug">
-                      {facility.name}
-                    </h2>
-                    <p className="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed font-light">
-                      {facility.description}
-                    </p>
-                  </div>
-                  <div className="flex justify-between items-center text-[10px] text-slate-450 font-semibold border-t border-slate-100 dark:border-slate-800 pt-3 mt-1">
-                    <span>{facility.timings.split('(')[0].trim()}</span>
-                    <Link
-                      to={`/campus/${facility.id}`}
-                      className="inline-flex items-center gap-1 text-royal-blue dark:text-accent-gold hover:underline focus:outline-none"
-                    >
-                      Details &raquo;
-                    </Link>
-                  </div>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </motion.div>
+        </div>
       </section>
 
-      {/* 6. Testimonials Slider */}
-      <section className="py-24 bg-slate-50 dark:bg-navy-light/40 border-y border-slate-205 dark:border-slate-850 transition-colors duration-300">
-        <div className="max-w-4xl mx-auto px-6 text-center flex flex-col items-center gap-10">
-          <div className="flex flex-col gap-2">
+      {/* 6. Vision & Mission Section */}
+      <section className="py-24 bg-slate-50 dark:bg-navy-light/40 border-y border-slate-205 dark:border-slate-850 transition-colors duration-300 text-left">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 flex flex-col gap-16">
+          <div className="flex flex-col gap-2 text-center">
             <span className="text-royal-blue dark:text-accent-gold font-semibold uppercase tracking-widest text-xs">
-              Student Perspectives
+              Institutional Values
             </span>
-            <h2 className="font-serif text-3xl md:text-5xl font-bold text-navy-dark dark:text-white">
-              Scholar Voices
+            <h2 className="font-serif text-3xl md:text-5xl font-bold text-navy-dark dark:text-white my-0 leading-tight">
+              Vision &amp; Mission
             </h2>
           </div>
 
-          <div className="relative w-full min-h-[220px] flex flex-col items-center justify-center p-8 bg-white dark:bg-navy-cardDark rounded-3xl border border-slate-200/80 dark:border-slate-850 shadow-lg text-center">
-            <RiDoubleQuotesR className="text-6xl text-royal-blue/10 dark:text-accent-gold/15 absolute top-6 left-8" />
-            <p className="relative z-10 text-base md:text-lg italic text-slate-655 dark:text-slate-300 leading-relaxed max-w-2xl">
-              "{testimonials[activeTestimonial].quote}"
-            </p>
-            <div className="mt-8 flex items-center gap-4">
-              <img
-                src={testimonials[activeTestimonial].avatar}
-                alt={testimonials[activeTestimonial].name}
-                className="w-12 h-12 rounded-full object-cover border border-royal-blue/20 dark:border-accent-gold/25"
-              />
-              <div className="text-left">
-                <h4 className="font-bold text-navy-dark dark:text-white text-sm">
-                  {testimonials[activeTestimonial].name}
-                </h4>
-                <p className="text-xs text-slate-500 dark:text-slate-400">
-                  {testimonials[activeTestimonial].role}
+          <motion.div
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch"
+          >
+            {/* Vision Card */}
+            <motion.div
+              variants={cardVariants}
+              className="p-8 md:p-10 rounded-3xl bg-white dark:bg-navy-cardDark border border-slate-205 dark:border-slate-850 shadow-md hover:shadow-xl hover-scale transition-all duration-300 relative overflow-hidden flex flex-col gap-6"
+            >
+              <div className="w-12 h-12 rounded-2xl bg-royal-blue/10 dark:bg-accent-gold/10 text-royal-blue dark:text-accent-gold flex items-center justify-center text-xl shrink-0">
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                </svg>
+              </div>
+              <div className="flex flex-col gap-3">
+                <h3 className="font-serif text-2xl font-bold text-navy-dark dark:text-white my-0 leading-tight">
+                  Our Core Vision
+                </h3>
+                <p className="text-sm md:text-base text-slate-500 dark:text-slate-400 leading-relaxed font-light mt-1">
+                  To build sound engineers with an aura of human values who are determined for social betterment.
                 </p>
               </div>
-            </div>
-          </div>
+            </motion.div>
 
-          <div className="flex gap-2">
-            {testimonials.map((_, idx) => (
-              <button
-                key={idx}
-                onClick={() => setActiveTestimonial(idx)}
-                className={`w-3.5 h-3.5 rounded-full border border-slate-300 dark:border-slate-700 transition-all duration-300 focus:outline-none cursor-pointer ${
-                  activeTestimonial === idx
-                    ? 'bg-royal-blue border-royal-blue dark:bg-accent-gold dark:border-accent-gold w-6'
-                    : 'bg-white dark:bg-slate-800'
-                }`}
-                aria-label={`Show testimonial ${idx + 1}`}
-              />
-            ))}
-          </div>
+            {/* Mission Card */}
+            <motion.div
+              variants={cardVariants}
+              className="p-8 md:p-10 rounded-3xl bg-white dark:bg-navy-cardDark border border-slate-205 dark:border-slate-850 shadow-md hover:shadow-xl hover-scale transition-all duration-300 relative overflow-hidden flex flex-col gap-6"
+            >
+              <div className="w-12 h-12 rounded-2xl bg-royal-blue/10 dark:bg-accent-gold/10 text-royal-blue dark:text-accent-gold flex items-center justify-center text-xl shrink-0">
+                <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div className="flex flex-col gap-3">
+                <h3 className="font-serif text-2xl font-bold text-navy-dark dark:text-white my-0 leading-tight">
+                  Our Mission Statement
+                </h3>
+                <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed font-light mt-1 mb-2">
+                  To promote SSASIT into a “Centre of excellence” in the field of Technical Education by:
+                </p>
+                <ul className="list-none pl-0 flex flex-col gap-3 my-0">
+                  <li className="flex items-start gap-2 text-sm text-slate-500 dark:text-slate-400 font-light">
+                    <span className="text-royal-blue dark:text-accent-gold select-none font-bold">✓</span>
+                    <span>Providing state of the art laboratories and institutional facilities</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm text-slate-500 dark:text-slate-400 font-light">
+                    <span className="text-royal-blue dark:text-accent-gold select-none font-bold">✓</span>
+                    <span>Encouraging students to cultivate Innovations, Leadership and Entrepreneurship skills</span>
+                  </li>
+                  <li className="flex items-start gap-2 text-sm text-slate-500 dark:text-slate-400 font-light">
+                    <span className="text-royal-blue dark:text-accent-gold select-none font-bold">✓</span>
+                    <span>Creating an environment for co-curricular and extra-curricular activities for integrated personality development of students with ethical and moral values.</span>
+                  </li>
+                </ul>
+              </div>
+            </motion.div>
+          </motion.div>
         </div>
       </section>
 
-      {/* 7. Call To Action Footer Banner */}
-      <section className="py-20 px-6 md:px-12 max-w-7xl mx-auto text-center">
-        <div className="rounded-3xl p-12 md:p-16 bg-gradient-to-br from-royal-blue to-blue-800 dark:from-navy-cardDark dark:to-navy-light text-white border-glow-gold relative overflow-hidden flex flex-col items-center gap-6">
-          <h2 className="font-serif text-3xl md:text-5xl font-bold">
-            Ready to Connect?
-          </h2>
-          <p className="max-w-xl text-slate-205 text-sm md:text-base leading-relaxed font-light">
-            Search faculty publications, filter events timeline databases, and explore premium facilities inside this student-crafted portal. All details are completely static cache offline-ready.
-          </p>
-          <Link
-            to="/contact"
-            className="px-8 py-3.5 rounded-full bg-white dark:bg-accent-gold text-royal-blue dark:text-navy-dark font-semibold text-sm tracking-wider hover:bg-slate-100 hover:scale-102 transition-all duration-300 cursor-pointer"
-          >
-            Contact Portal Administrators
-          </Link>
-        </div>
-      </section>
+
     </motion.div>
   );
 };

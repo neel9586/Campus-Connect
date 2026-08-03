@@ -17,6 +17,9 @@ const FacilityDetails = lazy(() => import('./pages/FacilityDetails'));
 const Events = lazy(() => import('./pages/Events'));
 const Gallery = lazy(() => import('./pages/Gallery'));
 const Contact = lazy(() => import('./pages/Contact'));
+const Techfest = lazy(() => import('./pages/Techfest'));
+const Gamon = lazy(() => import('./pages/Gamon'));
+const AdmissionInquiry = lazy(() => import('./pages/AdmissionInquiry'));
 
 function App() {
   return (
@@ -38,6 +41,9 @@ function App() {
                 <Route path="/events" element={<Events />} />
                 <Route path="/gallery" element={<Gallery />} />
                 <Route path="/contact" element={<Contact />} />
+                <Route path="/techfest" element={<Techfest />} />
+                <Route path="/gamon" element={<Gamon />} />
+                <Route path="/admission-inquiry" element={<AdmissionInquiry />} />
               </Routes>
             </Suspense>
           </main>

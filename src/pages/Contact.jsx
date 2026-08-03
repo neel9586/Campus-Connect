@@ -91,9 +91,13 @@ const Contact = () => {
                     Location Address
                   </h4>
                   <p className="text-sm font-medium text-slate-655 dark:text-slate-350 mt-1 leading-relaxed">
-                    128 University Blvd,
+                    SHREE SWAMI ATMANAND SARASWATI VIDHYA SANKUL
                     <br />
-                    Silicon Valley, CA 94043
+                    Kapodra, Varachha Road,
+                    <br />
+                    Surat, Gujarat. 395006
+                    <br />
+                    India
                   </p>
                 </div>
               </div>
@@ -123,7 +127,7 @@ const Contact = () => {
                     Inquiry Coordinates
                   </h4>
                   <p className="text-sm font-semibold text-navy-dark dark:text-white mt-1 leading-snug">
-                    info@campusconnect.edu
+                    info@ssasit.edu
                   </p>
                 </div>
               </div>
@@ -134,7 +138,7 @@ const Contact = () => {
           <div className="h-64 rounded-3xl overflow-hidden shadow-inner border border-slate-200 dark:border-slate-855 relative bg-slate-100 dark:bg-navy-cardDark">
             <iframe
               title="Google Map Embed"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3168.6282936746813!2d-122.08385108469244!3d37.422002179825126!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fb24b9b9e1e23%3A0x6d85a1532af41ffb!2sGoogleplex!5e0!3m2!1sen!2sus!4v1628178129831!5m2!1sen!2sus"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3719.527318889104!2d72.8762919175085!3d21.22280330000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04f6b902ee2a1%3A0x116fcdb2bd69883d!2sShree%20Swami%20Atmanand%20Saraswati%20Institute%20of%20Technology!5e0!3m2!1sen!2sin!4v1722681544321!5m2!1sen!2sin"
               width="100%"
               height="100%"
               style={{ border: 0, filter: 'contrast(1.1) opacity(0.85)' }}
