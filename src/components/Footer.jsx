@@ -90,11 +90,11 @@ const Footer = () => {
             </li>
             <li className="flex items-center gap-3">
               <FiPhone className="text-royal-blue dark:text-accent-gold text-base" />
-              <span>+1 (555) 0192-384</span>
+              <span>+91 261 2573552/53</span>
             </li>
             <li className="flex items-center gap-3">
               <FiMail className="text-royal-blue dark:text-accent-gold text-base" />
-              <span>info@ssasit.edu</span>
+              <span>admin@ssasit.ac.in</span>
             </li>
           </ul>
         </div>

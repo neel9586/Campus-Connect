@@ -116,11 +116,15 @@ const Faculty = () => {
                 >
                   {/* Photo with double border */}
                   <div className="relative w-28 h-28 mx-auto rounded-full overflow-hidden border-2 border-slate-100 dark:border-slate-800 p-1 flex items-center justify-center bg-slate-50 dark:bg-navy-light shrink-0">
-                    <img
-                      src={fac.image}
-                      alt={fac.name}
-                      className="w-full h-full object-cover rounded-full"
-                    />
+                    {fac.image ? (
+                      <img
+                        src={fac.image}
+                        alt={fac.name}
+                        className="w-full h-full object-cover rounded-full"
+                      />
+                    ) : (
+                      <FiUser className="w-12 h-12 text-slate-400 dark:text-slate-500" />
+                    )}
                   </div>
 
                   {/* Name and titles */}

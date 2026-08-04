@@ -1,35 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FiCompass, FiTarget, FiEye, FiAward } from 'react-icons/fi';
+import { FiCompass, FiTarget, FiEye, FiAward, FiUser } from 'react-icons/fi';
 
 const Explore = () => {
-  const milestones = [
-    {
-      year: "2012",
-      title: "Inception of Portal & Campus",
-      description: "Founded with 3 departments (CSE, ECE, Mechanical) to establish a state-of-the-art alternative school."
-    },
-    {
-      year: "2016",
-      title: "The Zenith Automated Library",
-      description: "Inauguration of our digitized reading hub housing online subscription links and RF inventory tools."
-    },
-    {
-      year: "2019",
-      title: "Supercomputing & Research Rings",
-      description: "Setting up private core server racks enabling AI modeling and quantum cryptography research."
-    },
-    {
-      year: "25th Ann.",
-      title: "Venture Financing and MBA Block",
-      description: "Collaboration with global financial blocks to establish the Campus Business Simulation suites."
-    },
-    {
-      year: "2026",
-      title: "100% Sustainable Solar Transit",
-      description: "Conversion to microgrid panels and introduction of electric autonomous shuttle lines."
-    }
-  ];
+
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -118,11 +92,9 @@ const Explore = () => {
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         <div className="lg:col-span-4 relative flex justify-center">
           <div className="relative group max-w-sm rounded-3xl overflow-hidden border-glow-gold bg-navy-cardDark shadow-xl w-full">
-            <img
-              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=600&q=80"
-              alt="Principal Prof. Dr. Jignesh G. Vaghasia"
-              className="w-full h-80 lg:h-96 object-cover group-hover:scale-103 transition-transform duration-500"
-            />
+            <div className="w-full h-80 lg:h-96 bg-slate-50 dark:bg-navy-light flex items-center justify-center text-royal-blue/20 dark:text-accent-gold/20">
+              <FiUser className="w-32 h-32" />
+            </div>
             <div className="absolute inset-0 bg-gradient-to-t from-navy-dark/80 via-transparent to-transparent flex flex-col justify-end p-6 text-left">
               <span className="text-accent-gold text-xs font-bold uppercase tracking-wider">Principal</span>
               <h3 className="font-serif text-lg font-bold text-white mt-1">Prof. Dr. Jignesh G. Vaghasia</h3>
@@ -164,51 +136,7 @@ const Explore = () => {
         </div>
       </section>
 
-      {/* History and Milestones (Timeline) */}
-      <section className="flex flex-col gap-12">
-        <div>
-          <span className="text-royal-blue dark:text-accent-gold font-semibold uppercase tracking-widest text-xs">
-            Chronological Journey
-          </span>
-          <h2 className="font-serif text-3xl md:text-5xl font-bold text-navy-dark dark:text-white mt-2">
-            Campus Milestones
-          </h2>
-        </div>
 
-        {/* Timeline Desktop/Mobile */}
-        <div className="relative border-l border-slate-205 dark:border-slate-800 ml-4 md:ml-8 pl-8 md:pl-12 py-4 flex flex-col gap-12">
-          {milestones.map((milestone, idx) => (
-            <motion.div
-              key={idx}
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: "-80px" }}
-              transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="relative flex flex-col md:flex-row md:items-baseline gap-2 md:gap-8 group"
-            >
-              {/* Timeline dot */}
-              <div className="absolute -left-[41px] md:-left-[57px] top-1.5 w-6 h-6 rounded-full bg-white dark:bg-navy-dark border-2 border-royal-blue dark:border-accent-gold flex items-center justify-center shadow-md group-hover:scale-115 transition-transform duration-300">
-                <span className="w-2 h-2 rounded-full bg-royal-blue dark:bg-accent-gold" />
-              </div>
-
-              {/* Year badge */}
-              <div className="inline-block text-royal-blue dark:text-accent-gold font-sans font-extrabold text-lg md:text-xl tracking-wide min-w-[90px]">
-                {milestone.year}
-              </div>
-
-              {/* Milestone Details */}
-              <div className="p-6 md:p-8 rounded-2xl bg-white dark:bg-navy-cardDark border border-slate-200 dark:border-slate-850 shadow-sm max-w-2xl text-left">
-                <h3 className="text-base md:text-lg font-bold text-navy-dark dark:text-white my-0">
-                  {milestone.title}
-                </h3>
-                <p className="text-xs md:text-sm text-slate-500 dark:text-slate-400 mt-2 leading-relaxed">
-                  {milestone.description}
-                </p>
-              </div>
-            </motion.div>
-          ))}
-        </div>
-      </section>
     </motion.div>
   );
 };

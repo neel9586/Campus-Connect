@@ -97,7 +97,7 @@ const AdmissionInquiry = () => {
                 </div>
                 <div>
                   <h4 className="text-[10px] uppercase font-bold tracking-wider text-slate-400">Admissions Helpline</h4>
-                  <p className="font-semibold text-navy-dark dark:text-white mt-0.5">+1 (555) 0142-990</p>
+                  <p className="font-semibold text-navy-dark dark:text-white mt-0.5">+91 261 2573552/53</p>
                 </div>
               </div>
 
@@ -107,7 +107,7 @@ const AdmissionInquiry = () => {
                 </div>
                 <div>
                   <h4 className="text-[10px] uppercase font-bold tracking-wider text-slate-400">Electronic Desk</h4>
-                  <p className="font-semibold text-navy-dark dark:text-white mt-0.5">admissions@ssasit.edu</p>
+                  <p className="font-semibold text-navy-dark dark:text-white mt-0.5">admin@ssasit.ac.in</p>
                 </div>
               </div>
             </div>
@@ -120,19 +120,19 @@ const AdmissionInquiry = () => {
             <ul className="flex flex-col gap-4 text-xs font-medium text-slate-600 dark:text-slate-400 pl-0 list-none">
               <li className="flex justify-between border-b border-slate-200 dark:border-slate-800 pb-2">
                 <span>Registration Commencement:</span>
-                <span className="font-semibold text-navy-dark dark:text-white">Jan 10, 2027</span>
+                <span className="font-semibold text-navy-dark dark:text-white">Coming Soon</span>
               </li>
               <li className="flex justify-between border-b border-slate-200 dark:border-slate-800 pb-2">
                 <span>Inquiry Registration Deadline:</span>
-                <span className="font-semibold text-navy-dark dark:text-white">Mar 15, 2027</span>
+                <span className="font-semibold text-navy-dark dark:text-white">Coming Soon</span>
               </li>
               <li className="flex justify-between border-b border-slate-200 dark:border-slate-800 pb-2">
                 <span>First Merit Allotment:</span>
-                <span className="font-semibold text-navy-dark dark:text-white">Apr 02, 2027</span>
+                <span className="font-semibold text-navy-dark dark:text-white">Coming Soon</span>
               </li>
               <li className="flex justify-between">
                 <span>Counseling Rounds Begin:</span>
-                <span className="font-semibold text-navy-dark dark:text-white">May 10, 2027</span>
+                <span className="font-semibold text-navy-dark dark:text-white">Coming Soon</span>
               </li>
             </ul>
           </div>

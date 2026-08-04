@@ -48,15 +48,7 @@ const Departments = () => {
             variants={cardVariants}
             className="flex flex-col rounded-2xl overflow-hidden bg-white dark:bg-navy-cardDark border border-slate-200 dark:border-slate-855 hover-scale shadow-md hover:shadow-xl transition-all duration-300 group"
           >
-            {/* Dept Image */}
-            <div className="relative h-60 overflow-hidden">
-              <img
-                src={dept.image}
-                alt={dept.name}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
-            </div>
+
 
             {/* Dept Contents */}
             <div className="p-8 flex flex-col flex-grow gap-4">
@@ -66,11 +58,7 @@ const Departments = () => {
               <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed line-clamp-3 flex-grow font-light">
                 {dept.shortDescription}
               </p>
-              <div className="flex flex-wrap gap-2 text-xs font-semibold text-slate-400">
-                <span>{dept.courses.length} Active Courses</span>
-                <span>•</span>
-                <span>{dept.laboratories.length} Core Labs</span>
-              </div>
+
               <Link
                 to={`/departments/${dept.id}`}
                 className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-royal-blue dark:text-accent-gold group/btn mt-2 focus:outline-none"

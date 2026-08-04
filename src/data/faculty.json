@@ -1,23 +1,867 @@
 [
   {
-    "id": "sarah-jenkins",
-    "name": "Dr. Sarah Jenkins",
-    "designation": "Professor & HOD",
-    "qualification": "Ph.D. in Computer Science (Stanford University)",
-    "department": "computer-engineering",
-    "email": "s.jenkins@ssasit.edu",
-    "researchInterest": "Advanced Neural Architectures & Spatial AI",
-    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+    "id": "tushar-mangukiya",
+    "name": "Prof. Tushar M. Mangukiya",
+    "designation": "HOD & Assistant Professor",
+    "qualification": "M.Phil.",
+    "department": "humanities",
+    "email": "head_hnss@ssasit.ac.in",
+    "image": ""
   },
   {
-    "id": "marcus-vance",
-    "name": "Dr. Marcus Vance",
-    "designation": "Professor & HOD",
-    "qualification": "Ph.D. in Microelectronics (MIT)",
+    "id": "ami-sojitra",
+    "name": "Prof. Ami G. Sojitra",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "humanities",
+    "email": "ami.sojitra@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "chintan-sojitra",
+    "name": "Prof. Chintan Sojitra",
+    "designation": "Assistant Professor",
+    "qualification": "M.A.",
+    "department": "humanities",
+    "email": "chintan.sojitra@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "ankita-jani",
+    "name": "Prof. Ankita H. Jani",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.Sc.",
+    "department": "humanities",
+    "email": "ankita.jani@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "urmila-shah",
+    "name": "Prof. Urmila R. Shah",
+    "designation": "Assistant Professor",
+    "qualification": "M.A.",
+    "department": "humanities",
+    "email": "urmila.shah@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "vidhi-desai",
+    "name": "Prof. Vidhi K. Desai",
+    "designation": "Assistant Professor",
+    "qualification": "M.Sc.",
+    "department": "humanities",
+    "email": "vidhi.desai@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "dharati-shah",
+    "name": "Dr. Dharati M. Shah",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "department": "humanities",
+    "email": "dharati.shah@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "anand-kushwaha",
+    "name": "Prof. Anand R. Kushwaha",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.Sc.",
+    "department": "humanities",
+    "email": "anand.kushwaha@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "bhavixa-bhagat",
+    "name": "Dr. Bhavixa P. Bhagat",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "department": "humanities",
+    "email": "bhavixa.bhagat@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "jashminiben-gohil",
+    "name": "Dr. Jashminiben M. Gohil",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "department": "humanities",
+    "email": "jashminiben.gohil@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "nirali-galani",
+    "name": "Dr. Nirali H. Galani",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "department": "humanities",
+    "email": "nirali.galani@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "khushbu-das",
+    "name": "Dr. Khushbu J. Das",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "department": "humanities",
+    "email": "khushbu.das@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "urvisha-lathia",
+    "name": "Dr. Urvisha M. Lathia",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "department": "humanities",
+    "email": "urvisha.lathia@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "sneha-patel",
+    "name": "Dr. Sneha K. Patel",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "department": "humanities",
+    "email": "sneha.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "gajendrasinh-mori",
+    "name": "DR. GAJENDRASINH NATVARSINH MORI",
+    "designation": "HOD & Assistant Professor",
+    "qualification": "Ph.D.",
+    "department": "mca",
+    "email": "head_mca@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "neha-surti",
+    "name": "Prof. Neha Harin Surti",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "mca",
+    "email": "neha.surti@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "leena-chaudhari",
+    "name": "Prof. Leena Kashinath Chaudhari",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "mca",
+    "email": "leena.chaudhari@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "dimpal-prajapati-mca",
+    "name": "Dimpal Prajapati",
+    "designation": "Lab Assistant - BCA/MCA",
+    "qualification": "Diploma",
+    "department": "mca",
+    "email": "dimpal.prajapati@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "sanket-trivedi",
+    "name": "Prof. Sanket Trivedi",
+    "designation": "HOD & Assistant Professor",
+    "qualification": "M.C.A.",
+    "department": "bca",
+    "email": "head_bca@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "vipulkumar-chaudhari",
+    "name": "Prof. Vipulkumar Chaudhari",
+    "designation": "Assistant Professor",
+    "qualification": "M.C.A.",
+    "department": "bca",
+    "email": "vipulkumar.chaudhari@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "vaishnavi-bhathawla",
+    "name": "Prof. Vaishnavi Bhathawla",
+    "designation": "Assistant Professor",
+    "qualification": "M.C.A.",
+    "department": "bca",
+    "email": "vaishnavi.bhathawla@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "swetal-patel",
+    "name": "Prof. Swetal Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.C.A.",
+    "department": "bca",
+    "email": "swetal.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "shashikant-patel",
+    "name": "Prof. Shashikant Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.C.A.",
+    "department": "bca",
+    "email": "shashikant.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "bhumika-rana",
+    "name": "Prof. Bhumika Rana",
+    "designation": "Assistant Professor",
+    "qualification": "M.C.A.",
+    "department": "bca",
+    "email": "bhumika.rana@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "selaja-unadkat",
+    "name": "Prof. Selaja Unadkat",
+    "designation": "Assistant Professor",
+    "qualification": "M.C.A.",
+    "department": "bca",
+    "email": "selaja.unadkat@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "hetal-patel-bca",
+    "name": "Prof. Hetal Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.C.A.",
+    "department": "bca",
+    "email": "hetal.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "rajat-chawla",
+    "name": "Prof. Rajat Chawla",
+    "designation": "Assistant Professor",
+    "qualification": "M.C.A.",
+    "department": "bca",
+    "email": "rajat.chawla@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "nikita-parmar",
+    "name": "Prof. Nikita Parmar",
+    "designation": "Assistant Professor",
+    "qualification": "M.C.A.",
+    "department": "bca",
+    "email": "nikita.parmar@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "abhishek-tiwari",
+    "name": "Prof. Abhishek Tiwari",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.C.A.",
+    "department": "bca",
+    "email": "abhishek.tiwari@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "dimpal-prajapati",
+    "name": "Dimpal Prajapati",
+    "designation": "Lab Assistant - BCA/MCA",
+    "qualification": "Diploma",
+    "department": "bca",
+    "email": "dimpal.prajapati@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "lalitkumar-tank-mba",
+    "name": "Dr. Lalitkumar H Tank",
+    "designation": "HOD & Associate Professor",
+    "qualification": "Ph.D.",
+    "department": "mba",
+    "email": "head_bba@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "bhargav-sodha",
+    "name": "Prof. Bhargav Ketanbhai Sodha",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.B.A.",
+    "department": "mba",
+    "email": "bhargav.sodha@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "jyoti-tank",
+    "name": "Prof. Jyoti L. Tank",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.B.A.",
+    "department": "mba",
+    "email": "jyoti.tank@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "lalitkumar-tank",
+    "name": "Dr. Lalitkumar H Tank",
+    "designation": "HOD & Associate Professor",
+    "qualification": "Ph.D.",
+    "department": "bba",
+    "email": "head_bba@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "hetal-balar",
+    "name": "Prof. Hetal S Balar",
+    "designation": "Assistant Professor",
+    "qualification": "M.B.A.",
+    "department": "bba",
+    "email": "hetal.balar@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "birju-patil",
+    "name": "Prof. Birju M Patil",
+    "designation": "Assistant Professor",
+    "qualification": "M.B.A.",
+    "department": "bba",
+    "email": "birju.patil@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "shreyas-trivedi",
+    "name": "Prof. Shreyas Kaushikbhai Trivedi",
+    "designation": "Assistant Professor",
+    "qualification": "M.B.A.",
+    "department": "bba",
+    "email": "shreyas.trivedi@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "karanbhai-kachhadiya",
+    "name": "Prof. Kachhadiya Karanbhai Pravinbhai",
+    "designation": "Assistant Professor",
+    "qualification": "M.B.A.",
+    "department": "bba",
+    "email": "karanbhai.kachhadiya@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "hardik-soneria",
+    "name": "Prof. Hardik C. Soneria",
+    "designation": "HOD & Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "information-technology",
+    "email": "hardik.soneria@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "zinal-gohil",
+    "name": "Prof. Zinal M. Gohil",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "information-technology",
+    "email": "zinal.gohil@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "vidhi-patel",
+    "name": "Prof. Vidhi D. Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "vidhi.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "hemangee-mirani",
+    "name": "Prof. Hemangee B. Mirani",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "information-technology",
+    "email": "hemangee.mirani@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "nilam-patoliya",
+    "name": "Prof. Nilam Hirenbhai Patoliya",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "nilam.patoliya@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "foram-parekh",
+    "name": "Prof. Foram Jigneshbhai Parekh",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "foram.parekh@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "khushbu-khamar",
+    "name": "Prof. Khushbu Khamar",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "khushbu.khamar@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "foram-patel",
+    "name": "Prof. Foram Nareshbhai Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "foram.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "mittal-patel",
+    "name": "Prof. Mittal Naitik Patel",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "information-technology",
+    "email": "mittal.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "preeti-namdeo",
+    "name": "Prof. Preeti Namdeo",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "preeti.namdeo@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "bhavini-patel",
+    "name": "Prof. Bhavini Dilipbhai Patel",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "bhavini.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "sujal-patel",
+    "name": "Prof. Sujal Ishwarlal Patel",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "sujal.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "bhoomika-patel",
+    "name": "Prof. Bhoomika Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "bhoomika.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "payal-naykawala-it",
+    "name": "Prof. Payal Vicky Naykawala",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "payal.naykawala@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "rashmi-athavia-it",
+    "name": "Prof. Rashmi Tejash Athavia",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "rashmi.athavia@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "priyanka-dhakecha-it",
+    "name": "Prof. Priyanka Dhakecha",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "information-technology",
+    "email": "priyanka.dhakecha@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "nilesh-patel",
+    "name": "Nilesh Rajeshbhai Patel",
+    "designation": "Lab Assistant - IT",
+    "qualification": "Diploma",
+    "department": "information-technology",
+    "email": "nilesh.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "ajay-babariya",
+    "name": "Mr. Ajay Maheshbhai Babariya",
+    "designation": "Lab Assistant - IT",
+    "qualification": "Diploma",
+    "department": "information-technology",
+    "email": "ajay.babariya@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "roshni-patel",
+    "name": "PROF. ROSHNI ARVINDBHAI PATEL",
+    "designation": "HOD & Assistant Professor",
+    "qualification": "M.E.",
+    "department": "electrical-engineering",
+    "email": "head_ele@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "jayesh-mistry",
+    "name": "MR. JAYESH A. MISTRY",
+    "designation": "Electrician",
+    "qualification": "Diploma",
+    "department": "electrical-engineering",
+    "email": "jayesh.mistry@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "mahesh-mangukiya",
+    "name": "PROF. MAHESH K. MANGUKIYA",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "electrical-engineering",
+    "email": "mahesh.mangukiya@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "kaushik-dhola",
+    "name": "PROF. KAUSHIK V. DHOLA",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "electrical-engineering",
+    "email": "kaushik.dhola@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "avni-lakhlani",
+    "name": "Prof. Avni P. Lakhlani",
+    "designation": "HOD & Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
     "department": "ece-engineering",
-    "email": "m.vance@ssasit.edu",
-    "researchInterest": "Next-Gen RF Integrated Circuits & Sensors",
-    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+    "email": "head_ec@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "ankita-prajapati",
+    "name": "Prof. Ankita R. Prajapati",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "ece-engineering",
+    "email": "ankita.prajapati@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "krupali-umaria",
+    "name": "Dr. Krupali Umaria",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D.",
+    "department": "ece-engineering",
+    "email": "krupali.umaria@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "hetali-patel",
+    "name": "Prof. Hetali Ankur Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "ece-engineering",
+    "email": "hetali.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "shalini-rai",
+    "name": "Prof. Rai Shalini Sunilkumar",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "ece-engineering",
+    "email": "shalini.rai@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "tejaskumar-prajapati",
+    "name": "Prof. Tejaskumar Kishorbhai Prajapati",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "ece-engineering",
+    "email": "tejaskumar.prajapati@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "himanshu-rakholiya",
+    "name": "Prof. Himanshu V. Rakholiya",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "ece-engineering",
+    "email": "himanshu.rakholiya@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "nisha-sarvaiya",
+    "name": "Prof. Nisha B. Sarvaiya",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "ece-engineering",
+    "email": "nisha.sarvaiya@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "piyush-lakhanakiya",
+    "name": "Mr. Lakhanakiya Piyush Shambhu Bhai",
+    "designation": "Lab Assistant - E&C",
+    "qualification": "Diploma",
+    "department": "ece-engineering",
+    "email": "piyush.lakhanakiya@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "chirag-patel",
+    "name": "Prof. Chirag R. Patel",
+    "designation": "HOD & Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "computer-engineering",
+    "email": "head_comp@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "drashti-chauhan",
+    "name": "Prof. Drashti J. Chauhan",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "computer-engineering",
+    "email": "drashti.chauhan@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "vrutti-shah",
+    "name": "Prof. Vrutti D. Shah",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "vrutti.shah@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "hardik-soneria",
+    "name": "Prof. Hardik C. Soneria",
+    "designation": "HOD(IT) & Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "computer-engineering",
+    "email": "hardik.soneria@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "ami-patel",
+    "name": "Prof. Ami D. Patel",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "computer-engineering",
+    "email": "ami.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "dipali-shah",
+    "name": "Prof. Dipali B. Shah",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "dipali.shah@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "nidhi-patel",
+    "name": "Prof. Nidhi A. Patel",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "computer-engineering",
+    "email": "nidhi.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "parul-kalsariya",
+    "name": "Prof. Parul A. Kalsariya",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "parul.kalsariya@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "komalben-kansara",
+    "name": "Prof. Komalben Vinaykumar Kansara",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "komalben.kansara@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "trupti-dilhiwala",
+    "name": "Prof. Trupti R. Dilhiwala",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "trupti.dilhiwala@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "vipul-kania",
+    "name": "Prof. Vipul S. Kania",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "computer-engineering",
+    "email": "vipul.kania@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "mehul-patel",
+    "name": "Prof. Mehul B. Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "mehul.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "avani-patel",
+    "name": "Prof. Avani Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "avani.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "smruti-dave",
+    "name": "Prof. Smruti J. Dave",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "smruti.dave@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "pritesh-bhimani",
+    "name": "Prof. Pritesh Bhimani",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "pritesh.bhimani@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "tulshi-vadalia",
+    "name": "Prof. Tulshi Vadalia",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "tulshi.vadalia@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "karishma-patel",
+    "name": "Prof. Karishma Patel",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "computer-engineering",
+    "email": "karishma.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "hemangini-patel",
+    "name": "Prof. Hemangini Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "hemangini.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "payal-naykawala",
+    "name": "Prof. Payal Vicky Naykawala",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "payal.naykawala@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "rashmi-athavia",
+    "name": "Prof. Rashmi Tejash Athavia",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "rashmi.athavia@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "priyanka-dhakecha",
+    "name": "Prof. Priyanka Dhakecha",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "priyanka.dhakecha@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "rupal-patel",
+    "name": "Prof. Rupal Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "rupal.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "kanan-patel",
+    "name": "Prof. Kanan Patel",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "computer-engineering",
+    "email": "kanan.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "jayesh-nayka",
+    "name": "Mr. Jayesh R. Nayka",
+    "designation": "Network Administrator",
+    "qualification": "B.E.",
+    "department": "computer-engineering",
+    "email": "jayesh.nayka@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "hemangi-dhandhukiya",
+    "name": "Ms. Hemangi Dhandhukiya",
+    "designation": "Lab Assistant - Computer",
+    "qualification": "Diploma",
+    "department": "computer-engineering",
+    "email": "hemangi.dhandhukiya@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "kushal-soni",
+    "name": "Mr. Kushal Prakashchandra Soni",
+    "designation": "Network Administrator",
+    "qualification": "B.E.",
+    "department": "computer-engineering",
+    "email": "kushal.soni@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "monika-patel",
+    "name": "Monika N. Patel",
+    "designation": "Lab Assistant - Computer",
+    "qualification": "Diploma",
+    "department": "computer-engineering",
+    "email": "monika.patel@ssasit.ac.in",
+    "image": ""
   },
   {
     "id": "jignesh-vaghasia",
@@ -26,7 +870,7 @@
     "qualification": "Ph.D.",
     "department": "mechanical-engineering",
     "email": "head_mech@ssasit.ac.in",
-    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "bhumik-patel",
@@ -35,7 +879,7 @@
     "qualification": "M.E.",
     "department": "mechanical-engineering",
     "email": "bhumik.patel@ssasit.ac.in",
-    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "anil-mangukiya",
@@ -44,7 +888,7 @@
     "qualification": "M.E.",
     "department": "mechanical-engineering",
     "email": "anil.mangukiya@ssasit.ac.in",
-    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "vipul-goti",
@@ -53,7 +897,7 @@
     "qualification": "Ph.D. Pursuing",
     "department": "mechanical-engineering",
     "email": "vipul.goti@ssasit.ac.in",
-    "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "manish-bhatt",
@@ -62,7 +906,7 @@
     "qualification": "Ph.D. Pursuing",
     "department": "mechanical-engineering",
     "email": "manish.bhatt@ssasit.ac.in",
-    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "mayur-modi",
@@ -71,7 +915,7 @@
     "qualification": "Ph.D. Pursuing",
     "department": "mechanical-engineering",
     "email": "mayur.modi@ssasit.ac.in",
-    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "mayur-gohil",
@@ -80,7 +924,7 @@
     "qualification": "M.E.",
     "department": "mechanical-engineering",
     "email": "mayur.gohil@ssasit.ac.in",
-    "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "milan-senjaliya",
@@ -89,7 +933,7 @@
     "qualification": "M.E.",
     "department": "mechanical-engineering",
     "email": "milan.senjaliya@ssasit.ac.in",
-    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "haribhai-bareja",
@@ -98,7 +942,7 @@
     "qualification": "Diploma",
     "department": "mechanical-engineering",
     "email": "haribhai.bareja@ssasit.ac.in",
-    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "jayendra-patel",
@@ -107,47 +951,97 @@
     "qualification": "Welder",
     "department": "mechanical-engineering",
     "email": "jayendra.patel@ssasit.ac.in",
-    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
-    "id": "raghav-singhal",
-    "name": "Dr. Raghav Singhal",
-    "designation": "Dean & Professor of Finance",
-    "qualification": "Ph.D. in Venture Capital (London Business School)",
-    "department": "mba",
-    "email": "r.singhal@ssasit.edu",
-    "researchInterest": "Corporate FinTech Disruption & Behavioral Finance",
-    "image": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=400&q=80"
-  },
-  {
-    "id": "alistair-sterling",
-    "name": "Dr. Alistair Sterling",
-    "designation": "Professor & HOD",
-    "qualification": "Ph.D. in Structural Systems (Imperial College London)",
+    "id": "digant-pastagia",
+    "name": "Dr. Digant A. Pastagia",
+    "designation": "HOD & Associate Professor & GTU Co-ordinator",
+    "qualification": "Ph.D.",
     "department": "civil-engineering",
-    "email": "a.sterling@ssasit.edu",
-    "researchInterest": "Earthquake Dynamics & Seismic-damp Designs",
-    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
+    "email": "head_civil@ssasit.ac.in",
+    "image": ""
   },
   {
-    "id": "howard-stark",
-    "name": "Dr. Howard Stark",
-    "designation": "Professor & HOD",
-    "qualification": "Ph.D. in Power Electronics (MIT)",
-    "department": "electrical-engineering",
-    "email": "h.stark@ssasit.edu",
-    "researchInterest": "High Voltage Relays & Smart-Micro Grids",
-    "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+    "id": "avinash-satasiya",
+    "name": "Prof. Avinash P. Satasiya",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (Pur.)",
+    "department": "civil-engineering",
+    "email": "avinash.satasiya@ssasit.ac.in",
+    "image": ""
   },
   {
-    "id": "ken-thompson",
-    "name": "Dr. Ken Thompson",
-    "designation": "Professor & HOD",
-    "qualification": "Ph.D. in Cloud Networks (UC Berkeley)",
-    "department": "information-technology",
-    "email": "k.thompson@ssasit.edu",
-    "researchInterest": "Virtualization Pipelines & Ingress Routing APIs",
-    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+    "id": "hitenkumar-kheni",
+    "name": "Prof. Hitenkumar L. Kheni",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "civil-engineering",
+    "email": "hiten.kheni@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "snehal-chauhan",
+    "name": "Prof. Snehal R. Chauhan",
+    "designation": "Adhoc Assistant Professor",
+    "qualification": "M.E.",
+    "department": "civil-engineering",
+    "email": "snehal.chauhan@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "ajay-vadhrodiya",
+    "name": "Ajay G. Vadhrodiya",
+    "designation": "Lab Assistant & Microbiologist",
+    "qualification": "B.Sc.",
+    "department": "civil-engineering",
+    "email": "ajay.vadhrodiya@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "kaushik-vala",
+    "name": "Kaushik S. Vala",
+    "designation": "Environmental Engineer",
+    "qualification": "B.E.",
+    "department": "civil-engineering",
+    "email": "kaushik.vala@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "jigar-patel",
+    "name": "Mr. Jigar D. Patel",
+    "designation": "Lab Assistant - Civil",
+    "qualification": "Diploma",
+    "department": "civil-engineering",
+    "email": "jigar.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "vijaykumar-patel",
+    "name": "Mr. Vijaykumar B. Patel",
+    "designation": "Lab Assistant",
+    "qualification": "Diploma",
+    "department": "civil-engineering",
+    "email": "vijaykumar.patel@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "karm-balar",
+    "name": "Prof. Karm P. Balar",
+    "designation": "Assistant Professor",
+    "qualification": "M.E.",
+    "department": "civil-engineering",
+    "email": "karm.balar@ssasit.ac.in",
+    "image": ""
+  },
+  {
+    "id": "pradeepsinh-chauhan",
+    "name": "Prof. Pradeepsinh N. Chauhan",
+    "designation": "Assistant Professor & Dean Discipline",
+    "qualification": "Ph.D. Pursuing",
+    "department": "civil-engineering",
+    "email": "pradeepsinh.chauhan@ssasit.ac.in",
+    "image": ""
   },
   {
     "id": "brijesh-mehta",
@@ -157,7 +1051,7 @@
     "department": "imsc-it",
     "email": "head_mscit@ssasit.ac.in",
     "researchInterest": "Computer Networks & Advanced Data Security Systems",
-    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "ronak-vadiwala",
@@ -167,7 +1061,7 @@
     "department": "imsc-it",
     "email": "ronak.vadiwala@ssasit.edu",
     "researchInterest": "Relational Databases & Scalable API Controllers",
-    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "smruti-mehta",
@@ -177,7 +1071,7 @@
     "department": "imsc-it",
     "email": "smruti.mehta@ssasit.edu",
     "researchInterest": "Compiler Design Protocols & Logic Matrices",
-    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "dharmishtha-surati",
@@ -187,7 +1081,7 @@
     "department": "imsc-it",
     "email": "dharmishtha.surati@ssasit.edu",
     "researchInterest": "Advanced Cryptographic Signatures & Graphs",
-    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "bhavikkumar-chauhan",
@@ -197,7 +1091,7 @@
     "department": "imsc-it",
     "email": "bhavik.chauhan@ssasit.edu",
     "researchInterest": "Decentralized Virtualization & Cloud Security",
-    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "divya-padhiyar",
@@ -207,7 +1101,7 @@
     "department": "imsc-it",
     "email": "divya.padhiyar@ssasit.edu",
     "researchInterest": "Object-Oriented Programming & Web Engineering",
-    "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "radha-bhanderi",
@@ -217,17 +1111,7 @@
     "department": "imsc-it",
     "email": "radha.bhanderi@ssasit.edu",
     "researchInterest": "Microprocessor Integrations & Embedded Systems",
-    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80"
-  },
-  {
-    "id": "priyanka-patil",
-    "name": "Prof. Priyanka Chetan Patil",
-    "designation": "Assistant Professor",
-    "qualification": "Ph.D. Pursuing",
-    "department": "bca",
-    "email": "priyanka.patil@ssasit.edu",
-    "researchInterest": "Mobile Application Architectures & UI Optimization",
-    "image": "https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "priyankakumari-rathod",
@@ -237,7 +1121,7 @@
     "department": "imsc-it",
     "email": "priyanka.rathod@ssasit.edu",
     "researchInterest": "Information Engineering & Strategic Tech Valuations",
-    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "harshil-naik",
@@ -247,7 +1131,7 @@
     "department": "imsc-it",
     "email": "harshil.naik@ssasit.edu",
     "researchInterest": "Advanced Algorithmic Performance & Complexity Models",
-    "image": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "divyaben-nasariwala",
@@ -257,7 +1141,7 @@
     "department": "imsc-it",
     "email": "divyaben.nasariwala@ssasit.edu",
     "researchInterest": "Data Visualizations & Human Computer Interfaces",
-    "image": "https://images.unsplash.com/photo-1594744803329-e58b31de215f?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "sanjay-patil",
@@ -267,7 +1151,7 @@
     "department": "imsc-it",
     "email": "sanjay.patil@ssasit.edu",
     "researchInterest": "Software Systems Engineering & Quality Auditing",
-    "image": "https://images.unsplash.com/photo-1500048993953-d23a436266cf?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "dhaval-kargar",
@@ -277,7 +1161,7 @@
     "department": "imsc-it",
     "email": "dhaval.kargar@ssasit.edu",
     "researchInterest": "Network Configurations & Hardware Maintenance Hubs",
-    "image": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   },
   {
     "id": "suraj-gupta",
@@ -287,76 +1171,6 @@
     "department": "imsc-it",
     "email": "suraj.gupta@ssasit.edu",
     "researchInterest": "System Orchestrator Tools & Virtual Lab Configurations",
-    "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80"
-  },
-  {
-    "id": "philip-kotler",
-    "name": "Dr. Philip Kotler",
-    "designation": "Professor of Marketing & HOD",
-    "qualification": "Ph.D. in Marketing (MIT)",
-    "department": "bba",
-    "email": "p.kotler@ssasit.edu",
-    "researchInterest": "Retail Layout Metrics & Consumer Analytics",
-    "image": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=400&q=80"
-  },
-  {
-    "id": "donald-knuth",
-    "name": "Prof. Donald Knuth",
-    "designation": "Associate Professor & HOD",
-    "qualification": "M.S. in Software Systems (Stanford)",
-    "department": "bca",
-    "email": "d.knuth@ssasit.edu",
-    "researchInterest": "Discrete Logic Maps & Sorting Algorithms",
-    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
-  },
-  {
-    "id": "linus-torvalds",
-    "name": "Dr. Linus Torvalds",
-    "designation": "Professor & HOD",
-    "qualification": "Ph.D. in Operating Systems (Helsinki)",
-    "department": "mca",
-    "email": "l.torvalds@ssasit.edu",
-    "researchInterest": "Operating Kernels & Sandbox Compute Containers",
-    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
-  },
-  {
-    "id": "noam-chomsky",
-    "name": "Dr. Noam Chomsky",
-    "designation": "Professor of Linguistics & HOD",
-    "qualification": "Ph.D. in Cognitive Linguistics (Harvard)",
-    "department": "humanities",
-    "email": "n.chomsky@ssasit.edu",
-    "researchInterest": "Generative Sentence Logic & Structural Grammars",
-    "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
-  },
-  {
-    "id": "alan-mercer",
-    "name": "Dr. Alan Mercer",
-    "designation": "Associate Professor",
-    "qualification": "Ph.D. in Quantum Computing (Oxford University)",
-    "department": "computer-engineering",
-    "email": "a.mercer@ssasit.edu",
-    "researchInterest": "Quantum Crypto and Post-Quantum Protocols",
-    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
-  },
-  {
-    "id": "linda-choi",
-    "name": "Prof. Linda Choi",
-    "designation": "Assistant Professor",
-    "qualification": "M.S. in Software Systems (CMU)",
-    "department": "computer-engineering",
-    "email": "l.choi@ssasit.edu",
-    "researchInterest": "Distributed Web Interfaces & HCI Design Systems",
-    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
-  },
-  {
-    "id": "david-evans",
-    "name": "Dr. David Evans",
-    "designation": "Assistant Professor",
-    "qualification": "Ph.D. in Signal Processing (ETH Zurich)",
-    "department": "ece-engineering",
-    "email": "d.evans@ssasit.edu",
-    "researchInterest": "Satellite Signal Extraction & Array Networks",
-    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
+    "image": ""
   }
 ]

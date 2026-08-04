@@ -112,7 +112,7 @@ const Contact = () => {
                     Direct Phone Line
                   </h4>
                   <p className="text-sm font-semibold text-navy-dark dark:text-white mt-1 leading-snug">
-                    +1 (555) 0192-384
+                    +91 261 2573552/53
                   </p>
                 </div>
               </div>
@@ -127,7 +127,7 @@ const Contact = () => {
                     Inquiry Coordinates
                   </h4>
                   <p className="text-sm font-semibold text-navy-dark dark:text-white mt-1 leading-snug">
-                    info@ssasit.edu
+                    admin@ssasit.ac.in
                   </p>
                 </div>
               </div>

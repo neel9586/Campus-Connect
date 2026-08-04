@@ -83,11 +83,17 @@ const DepartmentDetails = () => {
             </span>
             
             <div className="flex items-center gap-4">
-              <img
-                src={department.hod.image}
-                alt={department.hod.name}
-                className="w-16 h-16 rounded-2xl object-cover border border-royal-blue/20 dark:border-accent-gold/25"
-              />
+              {department.hod.image ? (
+                <img
+                  src={department.hod.image}
+                  alt={department.hod.name}
+                  className="w-16 h-16 rounded-2xl object-cover border border-royal-blue/20 dark:border-accent-gold/25 shrink-0"
+                />
+              ) : (
+                <div className="w-16 h-16 rounded-2xl bg-royal-blue/10 dark:bg-accent-gold/10 border border-royal-blue/20 dark:border-accent-gold/25 flex items-center justify-center text-royal-blue dark:text-accent-gold shrink-0">
+                  <FiUser className="text-2xl" />
+                </div>
+              )}
               <div>
                 <h3 className="font-serif text-lg font-bold text-navy-dark dark:text-white my-0">
                   {department.hod.name}
@@ -165,11 +171,17 @@ const DepartmentDetails = () => {
                     key={fac.id}
                     className="p-5 rounded-2xl bg-white dark:bg-navy-cardDark border border-slate-205 dark:border-slate-850 flex items-center gap-4 hover:border-slate-300 dark:hover:border-slate-700 transition-colors duration-250 shadow-sm"
                   >
-                    <img
-                      src={fac.image}
-                      alt={fac.name}
-                      className="w-14 h-14 rounded-xl object-cover border border-slate-200 dark:border-slate-800"
-                    />
+                    {fac.image ? (
+                      <img
+                        src={fac.image}
+                        alt={fac.name}
+                        className="w-14 h-14 rounded-xl object-cover border border-slate-200 dark:border-slate-800 shrink-0"
+                      />
+                    ) : (
+                      <div className="w-14 h-14 rounded-xl bg-slate-100 dark:bg-navy-light/60 border border-slate-200 dark:border-slate-800 flex items-center justify-center text-slate-400 dark:text-slate-500 shrink-0">
+                        <FiUser className="text-xl" />
+                      </div>
+                    )}
                     <div className="text-left">
                       <h4 className="text-sm font-bold text-navy-dark dark:text-white my-0 leading-snug">
                         {fac.name}

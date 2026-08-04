@@ -1,46 +1,35 @@
 [
   {
-    "id": "quantum-summit-2026",
-    "title": "Zenith Quantum Summit 2026",
-    "category": "Academic",
-    "date": "2026-10-15",
-    "time": "09:30 AM - 04:30 PM",
-    "location": "Grand Convocation Hall",
-    "shortDescription": "A premier convergence of global pioneers detailing the breakthroughs in quantum algorithms.",
-    "description": "The Zenith Quantum Summit brings together top research students, professors, and industry leaders from IBM, Google, and Oxford to present active breakthroughs in post-quantum cryptography, quantum cryptography, and computing dynamics. Includes keynote segments and interactive hands-on code labs.",
-    "banner": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80"
-  },
-  {
-    "id": "hackathon-campus-connect",
-    "title": "SSASIT Hackfest",
+    "id": "vaividhya",
+    "title": "Vaividhya",
     "category": "Technical",
-    "date": "2026-09-08",
-    "time": "24 Hours (Begins 10:00 AM)",
-    "location": "Zenith AI Center",
-    "shortDescription": "24 hours of programming and project creation. Build systems solving campus-wide constraints.",
-    "description": "Hackfest challenges student groups to engineer software concepts that enrich local community or university lifespans. Sponsored by leading tech accelerators, winners walk away with project grants and incubation mentorship.",
-    "banner": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80"
+    "date": "2026-03-12",
+    "time": "09:00 AM - 05:00 PM",
+    "location": "Campus Auditorium",
+    "shortDescription": "The annual cultural and technical symposium of SSASIT, celebrating creativity, talent, and innovation.",
+    "description": "Vaividhya is the national-level cultural and tech symposium organized annually by SSASIT Surat. It features diverse competitions, workshops, artistic performances, and technical challenges designed to foster leadership and teamwork.",
+    "banner": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80"
   },
   {
-    "id": "cultural-aura-2026",
-    "title": "Campus Aura Art & Music Carnival",
-    "category": "Cultural",
-    "date": "2026-11-20",
-    "time": "03:00 PM - 10:00 PM",
-    "location": "Central Courtyard & Lawns",
-    "shortDescription": "Celebrating design, visual arts, soundscapes, and theatrical ensembles.",
-    "description": "Our highlight cultural extravaganza. Features design exhibitions, photography alleys, live fusion band concerts, classical theatrical musicals, and cuisines curated by culinary institutes.",
-    "banner": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80"
-  },
-  {
-    "id": "athletics-arena-championship",
-    "title": "Annual Inter-Department Athletics",
+    "id": "gameon",
+    "title": "Gameon",
     "category": "Sports",
-    "date": "2026-08-28",
-    "time": "07:00 AM - 06:00 PM",
-    "location": "Elite Sports Complex",
-    "shortDescription": "Teams compete across tracking, court tournaments, and swimming relays.",
-    "description": "The annual tournament testing fitness, stamina, and department collaboration. Showcases elite track events, swimming, table tennis, and lawn tennis, culminating in the Chancellor's Athletic Shield allocation.",
-    "banner": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=80"
+    "date": "2026-02-18",
+    "time": "08:00 AM - 06:00 PM",
+    "location": "Campus Sports Ground & Gymkhana",
+    "shortDescription": "The ultimate annual sports and gaming meet of SSASIT, displaying athleticism and competitive gaming skills.",
+    "description": "Gameon brings students together to compete in track events, outdoor sports, and indoor console/PC video gaming tournaments. A blend of traditional athletics and modern e-sports.",
+    "banner": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "vivir",
+    "title": "Vivir",
+    "category": "Cultural",
+    "date": "2025-09-15",
+    "time": "09:30 AM - 04:30 PM",
+    "location": "SSASIT Main Campus",
+    "shortDescription": "Techno-cultural showcase highlighting projects, prototypes, and expert developer workshops.",
+    "description": "Vivir is an academic and technology festival that showcases engineering projects, coding bootcamps, and robotics design, bridging the gap between classroom learnings and industry requirements.",
+    "banner": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80"
   }
 ]

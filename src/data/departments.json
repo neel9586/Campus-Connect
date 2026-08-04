@@ -1,5 +1,44 @@
 [
   {
+    "id": "imsc-it",
+    "name": "Integrated MSc IT",
+    "shortDescription": "Full-stack informatics, logic matrices, and computational algebra.",
+    "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+    "overview": "A comprehensive 5-year curriculum integrating software development, logical system architectures, cryptography algorithms, and math matrices for high performance data structures scaling.",
+    "hod": {
+      "name": "Dr. Brijeshkumar D. Mehta",
+      "designation": "Associate Professor & HOD",
+      "qualification": "Ph.D.",
+      "bio": "Dr. Brijeshkumar D. Mehta is the Head of Department for Integrated MSc IT, specializing in computer networks and information security architectures.",
+      "image": "",
+      "email": "head_mscit@ssasit.ac.in"
+    },
+    "laboratories": [
+      {
+        "name": "Software Compilation Design Lab",
+        "description": "Features virtual machines set up for researching lexers, parsers, and custom script runtimes.",
+        "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=400&q=80"
+      },
+      {
+        "name": "Algebraic Networks Simulation Lab",
+        "description": "Focused on algebraic calculations, algorithmic graph mappings, and networking vectors.",
+        "image": "https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=400&q=80"
+      }
+    ],
+    "courses": [
+      {
+        "level": "Integrated",
+        "name": "Integrated M.Sc in Information Technology",
+        "duration": "5 Years",
+        "seats": 60
+      }
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80"
+    ]
+  },
+  {
     "id": "mechanical-engineering",
     "name": "Mechanical Engineering",
     "shortDescription": "Advancing thermodynamics, dynamics, and automated fabrication systems.",
@@ -10,7 +49,7 @@
       "designation": "HOD & Professor",
       "qualification": "Ph.D.",
       "bio": "Prof. Dr. Jignesh G. Vaghasia is the Head of Department for Mechanical Engineering, leading research in thermal systems and manufacturing design.",
-      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80",
+      "image": "",
       "email": "head_mech@ssasit.ac.in"
     },
     "laboratories": [
@@ -51,11 +90,12 @@
     "image": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80",
     "overview": "Civil Engineering focuses on shaping resilient infrastructure: from high-rise buildings and transit lines to sustainable drainage channels. We integrate advanced structural materials with seismic monitoring rigs to withstand tectonic vulnerabilities.",
     "hod": {
-      "name": "Dr. Alistair Sterling",
-      "designation": "Professor & Head of Department",
-      "qualification": "Ph.D. in Structural Systems (Imperial College London)",
-      "bio": "Dr. Sterling has designed seismic-damping skyscrapers in Tokyo and currently advises public policy groups on infrastructure longevity.",
-      "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80"
+      "name": "Dr. Digant A. Pastagia",
+      "designation": "Associate Professor & GTU Co-ordinator",
+      "qualification": "Ph.D.",
+      "bio": "Dr. Digant A. Pastagia is the Associate Professor and Head of Department for Civil Engineering, leading research in structural systems and managing university coordinations.",
+      "image": "",
+      "email": "head_civil@ssasit.ac.in"
     },
     "laboratories": [
       {
@@ -95,11 +135,12 @@
     "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80",
     "overview": "The Department of Computer Engineering provides a premier research-oriented environment focusing on AI, Cloud Architecture, Cyber-Physical Systems, and Quantum Computing. Through advanced curriculum and corporate tie-ups with leading Silicon Valley tech conglomerates, we foster innovation and elite engineering discipline.",
     "hod": {
-      "name": "Dr. Sarah Jenkins",
-      "designation": "Professor & Head of Department",
-      "qualification": "Ph.D. in Computer Science (Stanford University)",
-      "bio": "Dr. Jenkins has over 18 years of academic and industrial research hosting elite patents in Advanced Deep Learning and Robotics. Former Principal Architect at Google Brain.",
-      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+      "name": "Prof. Chirag R. Patel",
+      "designation": "HOD & Assistant Professor",
+      "qualification": "Ph.D. (Pur.)",
+      "bio": "Prof. Chirag R. Patel is the Head of Department for Computer Engineering, managing academic workflows and research development.",
+      "image": "",
+      "email": "head_comp@ssasit.ac.in"
     },
     "laboratories": [
       {
@@ -139,11 +180,12 @@
     "image": "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=80",
     "overview": "The Department of Electrical Engineering equips students to design intelligent energy solutions. Our courses cover electrical circuitry grids, solar converters, hybrid motors, and solid-state power systems.",
     "hod": {
-      "name": "Dr. Howard Stark",
-      "designation": "Professor & Head of Department",
-      "qualification": "Ph.D. in Power Systems (MIT)",
-      "bio": "Dr. Stark is a recipient of national energy innovation awards, specializing in integration of wind-solar grids and high-voltage transmission relays.",
-      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+      "name": "PROF. ROSHNI ARVINDBHAI PATEL",
+      "designation": "HOD & Assistant Professor",
+      "qualification": "M.E.",
+      "bio": "PROF. ROSHNI ARVINDBHAI PATEL is the Head of Department for Electrical Engineering, leading coursework in electrical circuits and renewable systems.",
+      "image": "",
+      "email": "head_ele@ssasit.ac.in"
     },
     "laboratories": [
       {
@@ -183,11 +225,12 @@
     "image": "https://images.unsplash.com/photo-1517055727180-d5a174381735?auto=format&fit=crop&w=800&q=80",
     "overview": "The Department of Electronics & Communication Engineering equips students to design high-speed communication systems, microcontrollers, and micro-electromechanical systems (MEMS). We build systems that power local telecommunications networks and deep-space communication channels.",
     "hod": {
-      "name": "Dr. Marcus Vance",
-      "designation": "Professor & Head of Department",
-      "qualification": "Ph.D. in Microelectronics (MIT)",
-      "bio": "Dr. Vance is a recipient of the IEEE Semiconductor Innovation Award, with 25+ years expertise in RF Integrated Circuits and VLSI system designs for medical bio-sensors.",
-      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+      "name": "Prof. Avni P. Lakhlani",
+      "designation": "HOD & Assistant Professor",
+      "qualification": "Ph.D. (Pur.)",
+      "bio": "Prof. Avni P. Lakhlani is the Head of Department for Electronics & Communication Engineering, managing core academic curriculums and labs.",
+      "image": "",
+      "email": "head_ec@ssasit.ac.in"
     },
     "laboratories": [
       {
@@ -227,11 +270,12 @@
     "image": "https://images.unsplash.com/photo-1515378866547-44a9e5cb89f0?auto=format&fit=crop&w=800&q=80",
     "overview": "The IT Department structures hyper-scale databases, protects application surfaces from threat vectors, and automates server deployment pipelines using Kubernetes cluster architectures.",
     "hod": {
-      "name": "Dr. Ken Thompson",
-      "designation": "Professor & Head of Department",
-      "qualification": "Ph.D. in Cloud Networks (UC Berkeley)",
-      "bio": "Dr. Ken specializes in distributed system scheduling, OS kernelling, and hybrid cloud scaling topologies.",
-      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+      "name": "Prof. Hardik C. Soneria",
+      "designation": "HOD & Assistant Professor",
+      "qualification": "Ph.D. (Pur.)",
+      "bio": "Prof. Hardik C. Soneria is the Head of Department for Information Technology, leading networks engineering and cloud systems studies.",
+      "image": "",
+      "email": "hardik.soneria@ssasit.ac.in"
     },
     "laboratories": [
       {
@@ -265,56 +309,18 @@
     ]
   },
   {
-    "id": "imsc-it",
-    "name": "Integrated MSc IT",
-    "shortDescription": "Full-stack informatics, logic matrices, and computational algebra.",
-    "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-    "overview": "A comprehensive 5-year curriculum integrating software development, logical system architectures, cryptography algorithms, and math matrices for high performance data structures scaling.",
-    "hod": {
-      "name": "Dr. Brijeshkumar D. Mehta",
-      "designation": "Associate Professor & HOD",
-      "qualification": "Ph.D.",
-      "bio": "Dr. Brijeshkumar D. Mehta is the Head of Department for Integrated MSc IT, specializing in computer networks and information security architectures.",
-      "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80",
-      "email": "head_mscit@ssasit.ac.in"
-    },
-    "laboratories": [
-      {
-        "name": "Software Compilation Design Lab",
-        "description": "Features virtual machines set up for researching lexers, parsers, and custom script runtimes.",
-        "image": "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=400&q=80"
-      },
-      {
-        "name": "Algebraic Networks Simulation Lab",
-        "description": "Focused on algebraic calculations, algorithmic graph mappings, and networking vectors.",
-        "image": "https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=400&q=80"
-      }
-    ],
-    "courses": [
-      {
-        "level": "Integrated",
-        "name": "Integrated M.Sc in Information Technology",
-        "duration": "5 Years",
-        "seats": 60
-      }
-    ],
-    "gallery": [
-      "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80"
-    ]
-  },
-  {
     "id": "bba",
     "name": "BBA",
     "shortDescription": "Cultivating leaders in marketing, operations, and analytical strategy.",
     "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
     "overview": "The BBA program trains students in business fundamentals, marketing mechanics, corporate finance management, and fintech tools, prepping them for consulting and start-up environments.",
     "hod": {
-      "name": "Dr. Philip Kotler",
-      "designation": "Professor of Marketing",
-      "qualification": "Ph.D. in Marketing (MIT)",
-      "bio": "Dr. Kotler is a former strategist for Fortune 500 commerce groups, researching buyer behavior and interactive advertisements.",
-      "image": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=400&q=80"
+      "name": "Dr. Lalitkumar H Tank",
+      "designation": "HOD & Associate Professor",
+      "qualification": "Ph.D.",
+      "bio": "Dr. Lalitkumar H Tank is the Head of Department for Bachelor of Business Administration, directing studies in organizational analytics, entrepreneurship and modern business paradigms.",
+      "image": "",
+      "email": "head_bba@ssasit.ac.in"
     },
     "laboratories": [
       {
@@ -349,11 +355,12 @@
     "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=800&q=80",
     "overview": "The MBA programs empower students to manage multinational investment profiles, run simulations in asset valuation, and devise corporate restructuring strategy plans.",
     "hod": {
-      "name": "Dr. Raghav Singhal",
-      "designation": "Dean & Professor of Finance",
-      "qualification": "Ph.D. in Venture Capital (London Business School)",
-      "bio": "Dr. Singhal is a former investment partner at Goldman Sachs London and has published extensively on fintech disruptions and behavioral finance economics.",
-      "image": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=400&q=80"
+      "name": "Dr. Lalitkumar H Tank",
+      "designation": "HOD & Associate Professor",
+      "qualification": "Ph.D.",
+      "bio": "Dr. Lalitkumar H Tank is the Head of Department for Master of Business Administration, guiding students in executive leadership, business strategy, and managerial finance.",
+      "image": "",
+      "email": "head_bba@ssasit.ac.in"
     },
     "laboratories": [
       {
@@ -388,11 +395,12 @@
     "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=800&q=80",
     "overview": "Built for software aspirants, BCA covers web developments, android programming, database structure layouts, and software architectures to fit fast-growing tech demands.",
     "hod": {
-      "name": "Prof. Donald Knuth",
-      "designation": "Associate Professor & HOD",
-      "qualification": "M.S. in Software Systems (Stanford)",
-      "bio": "Dr. Donald researches discrete logic, algorithm complexity charts, and high-performance programming practices.",
-      "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80"
+      "name": "Prof. Sanket Trivedi",
+      "designation": "HOD & Assistant Professor",
+      "qualification": "M.C.A.",
+      "bio": "Prof. Sanket Trivedi is the Head of Department for Bachelor of Computer Applications, lecturing in advanced applications developments.",
+      "image": "",
+      "email": "head_bca@ssasit.ac.in"
     },
     "laboratories": [
       {
@@ -421,11 +429,12 @@
     "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
     "overview": "The MCA program covers structural database architectures, virtualization systems, Unix kernel scheduling, and modern web application layers, bridging theoretical computation with industry tooling.",
     "hod": {
-      "name": "Dr. Linus Torvalds",
-      "designation": "Professor & Head of Department",
-      "qualification": "Ph.D. in Operating Systems (Helsinki)",
-      "bio": "Dr. Linus Torvalds is an active open-source researcher, specializing in kernel development, system architectures, and virtualization.",
-      "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+      "name": "DR. GAJENDRASINH NATVARSINH MORI",
+      "designation": "HOD & Assistant Professor",
+      "qualification": "Ph.D.",
+      "bio": "Dr. Gajendrasinh Natvarsinh Mori is the Head of Department for Master of Computer Applications, supervising computer science applications, systems engineering and cybersecurity practices.",
+      "image": "",
+      "email": "head_mca@ssasit.ac.in"
     },
     "laboratories": [
       {
@@ -454,11 +463,12 @@
     "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80",
     "overview": "The Humanities Department explores literature, sociology, cognitive grammar models, and social economics. We training students in critical writing, ethics, and developmental analytics.",
     "hod": {
-      "name": "Dr. Noam Chomsky",
-      "designation": "Professor of Linguistics",
-      "qualification": "Ph.D. in Cognitive Linguistics (Harvard)",
-      "bio": "Dr. Chomsky is a leading theory author in mental structures, cognitive grammars, and generative sentence logic diagrams.",
-      "image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+      "name": "Prof. Tushar M. Mangukiya",
+      "designation": "HOD & Assistant Professor",
+      "qualification": "M.Phil.",
+      "bio": "Prof. Tushar M. Mangukiya is the Head of Department for Humanities & Social Science, lecturing in advanced communication, soft skills and professional development.",
+      "image": "",
+      "email": "head_hnss@ssasit.ac.in"
     },
     "laboratories": [
       {
